@@ -548,6 +548,32 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
 #latenight .lnhours b{color:#d9b866}
 @media(max-width:860px){#latenight .lnflex{grid-template-columns:1fr}#latenight .lnflyer{max-width:420px;margin:0 auto}}
 @media(max-width:520px){#latenight .ln{grid-template-columns:1fr}#latenight .ln img{height:180px}}
+
+/* delivery */
+#delivery{background:#111414;color:#fff}
+#delivery .stitle,#latenight .stitle{color:#fff}
+#delivery ul{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}
+@media(max-width:600px){#delivery ul{grid-template-columns:1fr}}
+#delivery .slead{color:rgba(255,255,255,.78)}
+#delivery .dvflex{display:grid;grid-template-columns:1fr 1.5fr;gap:36px;margin-top:48px;align-items:start}
+#delivery .dvflyer img{width:100%;border:1px solid rgba(201,168,92,.45);display:block}
+#delivery .dvset{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#delivery .dvcard{border:1px solid rgba(201,168,92,.35);background:rgba(255,255,255,.02)}
+#delivery .dvcard img{width:100%;height:150px;object-fit:cover;display:block}
+#delivery .dvcard div{padding:10px 12px}
+#delivery .dvcard h3{color:#d9b866;font-size:1.3rem;margin:0}
+#delivery .dvcard p{margin:2px 0 6px;font-size:.85rem;opacity:.85}
+#delivery h4{color:#d9b866;font-size:1rem;letter-spacing:.08em;margin:24px 0 8px;border-bottom:1px solid rgba(201,168,92,.35);padding-bottom:6px}
+#delivery ul{list-style:none;margin:0;padding:0}
+#delivery li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dotted rgba(255,255,255,.12);font-size:.92rem}
+#delivery .pz{color:#e6c77a;white-space:nowrap;text-align:right}
+#delivery .pz small{display:block;font-size:.7rem;opacity:.75;color:#fff}
+#delivery .dvnote{font-size:.8rem;opacity:.75;margin-top:10px}
+#delivery .dvbtn{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+#delivery .dvbtn a{flex:1;min-width:160px;text-align:center;padding:12px;border:1px solid #c9a85c;color:#e6c77a;text-decoration:none;letter-spacing:.08em}
+#delivery .dvbtn a.g{background:#06c755;border-color:#06c755;color:#fff}
+@media(max-width:860px){#delivery .dvflex{grid-template-columns:1fr}#delivery .dvflyer{max-width:420px;margin:0 auto}}
+@media(max-width:520px){#delivery .dvset{grid-template-columns:1fr}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HFSMMRGY03"></script>
@@ -589,6 +615,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
     <div class="hero-cta">
       <a href="#special" class="cta cta-g" data-until="2026-12-29T00:00:00+09:00">クリスマス・忘年会プラン</a>
       <a href="#latenight" class="cta cta-g">深夜メニュー</a>
+      <a href="#delivery" class="cta cta-g">デリバリー</a>
       <a href="#course" class="cta cta-g">冬季限定コースを見る</a>
       <a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" href="https://www.tablecheck.com/ja/mutsuki-miyakojima/reserve" class="cta cta-o">オンラインで予約する</a>
     </div>
@@ -620,6 +647,25 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
     <div class="lnflex">
       <div class="lnflyer"><img src="assets/late_night_flyer.jpg" alt="夢月 深夜メニュー チラシ" loading="lazy"></div>
       <div><div class="lngrid"><div class="ln"><img src="assets/late_ramen.jpg" alt="昔ながらの鶏中華そば" loading="lazy"><div><h3>昔ながらの鶏中華そば</h3><p>鶏の旨みが溶け込んだ醤油スープに細麺。懐かしい一杯。</p><div class="pz">1,100円（税込）<small>税別 1,000円</small></div></div></div><div class="ln"><img src="assets/late_udon.jpg" alt="黒豚肉の讃岐うどん" loading="lazy"><div><h3>黒豚肉の讃岐うどん</h3><p>コシのある讃岐うどんに黒豚をたっぷり。やさしい出汁で。</p><div class="pz">880円（税込）<small>税別 800円</small></div></div></div><div class="ln"><img src="assets/late_shimasoba.jpg" alt="夢月の島そば" loading="lazy"><div><h3>夢月の島そば</h3><p>澄んだスープに島そば、豚肉とかまぼこ。あっさり滋味深く。</p><div class="pz">880円（税込）<small>税別 800円</small></div></div></div><div class="ln"><img src="assets/late_steak.jpg" alt="〆のステーキもございます。" loading="lazy"><div><h3>〆のステーキもございます。</h3></div></div></div><div class="lnhours"><b>深夜営業</b> 22:00〜翌4:00（L.O. 3:30）／月曜定休<br>22時以降はご予約なしでもご来店いただけます。</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="delivery">
+  <div class="wrap rev">
+    <p class="eyebrow">DELIVERY / TAKEOUT</p>
+    <h2 class="stitle">夢月 デリバリーメニュー</h2>
+    <div class="rule"></div>
+    <p class="slead">夢月の味を、ご自宅やホテル、パーティー会場へ。<br>オードブル・ステーキセット・一品料理をお届けします。</p>
+    <div class="dvflex">
+      <div class="dvflyer"><img src="assets/delivery_menu.jpg" alt="夢月 デリバリーメニュー" loading="lazy"></div>
+      <div>
+        <div class="dvset"><div class="dvcard"><img src="assets/delivery_kinsei.jpg" alt="金星 夢月の定番オードブル（参考画像）" loading="lazy"><div><h3>金星</h3><p>夢月の定番オードブル</p><div class="pz" style="font-size:1.2rem">10,800円（税込）<small>税抜 10,000円</small></div></div></div><div class="dvcard"><img src="assets/delivery_suisei.jpg" alt="水星 夢月のおまかせオードブル（参考画像）" loading="lazy"><div><h3>水星</h3><p>夢月のおまかせオードブル</p><div class="pz" style="font-size:1.2rem">5,400円（税込）<small>税抜 5,000円</small></div></div></div></div>
+        <h4>セットメニュー（すべておにぎり付き）</h4><ul><li><span>黒毛和牛ヒレステーキセット 100g</span><span class="pz">3,780円（税込）<small>税抜 3,500円</small></span></li><li><span>黒毛和牛ヒレステーキセット 200g</span><span class="pz">5,940円（税込）<small>税抜 5,500円</small></span></li><li><span>黒毛和牛サーロインセット 100g</span><span class="pz">3,780円（税込）<small>税抜 3,500円</small></span></li><li><span>黒毛和牛サーロインセット 200g</span><span class="pz">5,940円（税込）<small>税抜 5,500円</small></span></li><li><span>馬肉カイノミステーキ 100g</span><span class="pz">5,400円（税込）<small>税抜 5,000円</small></span></li><li><span>ビーフシチューセット</span><span class="pz">1,296円（税込）<small>税抜 1,200円</small></span></li></ul>
+        <h4>アラカルトメニュー</h4><ul><li><span>天草大王地鶏タタキ</span><span class="pz">1,296円（税込）<small>税抜 1,200円</small></span></li><li><span>新鮮炙りレバー</span><span class="pz">1,296円（税込）<small>税抜 1,200円</small></span></li><li><span>天草大王地鶏砂ズリ焼き</span><span class="pz">864円（税込）<small>税抜 800円</small></span></li><li><span>丹波の黒枝豆</span><span class="pz">648円（税込）<small>税抜 600円</small></span></li><li><span>おにぎり</span><span class="pz">540円（税込）<small>税抜 500円</small></span></li><li><span>天草大王地鶏ステーキ</span><span class="pz">1,080円（税込）<small>税抜 1,000円</small></span></li><li><span>馬刺し3種盛り</span><span class="pz">3,240円（税込）<small>税抜 3,000円</small></span></li><li><span>ホルモンの天ぷら</span><span class="pz">1,080円（税込）<small>税抜 1,000円</small></span></li><li><span>ガーリックライス</span><span class="pz">1,296円（税込）<small>税抜 1,200円</small></span></li></ul>
+        <p class="dvnote">価格は税込（軽減税率8%）です。チラシ記載の価格は税抜です。お届けエリア・時間はお電話でご確認ください。</p>
+        <div class="dvbtn"><a href="tel:09082922774">電話で注文 090-8292-2774</a><a class="g" href="https://line.me/R/ti/p/@931bofos" target="_blank" rel="noopener">公式LINEで注文</a></div>
+      </div>
     </div>
   </div>
 </section>

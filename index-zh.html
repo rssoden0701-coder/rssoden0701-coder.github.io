@@ -548,6 +548,32 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
 #latenight .lnhours b{color:#d9b866}
 @media(max-width:860px){#latenight .lnflex{grid-template-columns:1fr}#latenight .lnflyer{max-width:420px;margin:0 auto}}
 @media(max-width:520px){#latenight .ln{grid-template-columns:1fr}#latenight .ln img{height:180px}}
+
+/* delivery */
+#delivery{background:#111414;color:#fff}
+#delivery .stitle,#latenight .stitle{color:#fff}
+#delivery ul{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}
+@media(max-width:600px){#delivery ul{grid-template-columns:1fr}}
+#delivery .slead{color:rgba(255,255,255,.78)}
+#delivery .dvflex{display:grid;grid-template-columns:1fr 1.5fr;gap:36px;margin-top:48px;align-items:start}
+#delivery .dvflyer img{width:100%;border:1px solid rgba(201,168,92,.45);display:block}
+#delivery .dvset{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#delivery .dvcard{border:1px solid rgba(201,168,92,.35);background:rgba(255,255,255,.02)}
+#delivery .dvcard img{width:100%;height:150px;object-fit:cover;display:block}
+#delivery .dvcard div{padding:10px 12px}
+#delivery .dvcard h3{color:#d9b866;font-size:1.3rem;margin:0}
+#delivery .dvcard p{margin:2px 0 6px;font-size:.85rem;opacity:.85}
+#delivery h4{color:#d9b866;font-size:1rem;letter-spacing:.08em;margin:24px 0 8px;border-bottom:1px solid rgba(201,168,92,.35);padding-bottom:6px}
+#delivery ul{list-style:none;margin:0;padding:0}
+#delivery li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dotted rgba(255,255,255,.12);font-size:.92rem}
+#delivery .pz{color:#e6c77a;white-space:nowrap;text-align:right}
+#delivery .pz small{display:block;font-size:.7rem;opacity:.75;color:#fff}
+#delivery .dvnote{font-size:.8rem;opacity:.75;margin-top:10px}
+#delivery .dvbtn{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+#delivery .dvbtn a{flex:1;min-width:160px;text-align:center;padding:12px;border:1px solid #c9a85c;color:#e6c77a;text-decoration:none;letter-spacing:.08em}
+#delivery .dvbtn a.g{background:#06c755;border-color:#06c755;color:#fff}
+@media(max-width:860px){#delivery .dvflex{grid-template-columns:1fr}#delivery .dvflyer{max-width:420px;margin:0 auto}}
+@media(max-width:520px){#delivery .dvset{grid-template-columns:1fr}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HFSMMRGY03"></script>
@@ -589,6 +615,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
     <div class="hero-cta">
       <a href="#special" class="cta cta-g" data-until="2026-12-29T00:00:00+09:00">聖誕・忘年會方案</a>
       <a href="#latenight" class="cta cta-g">深夜菜單</a>
+      <a href="#delivery" class="cta cta-g">外送</a>
       <a href="#course" class="cta cta-g">查看冬季限定套餐</a>
       <a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" href="https://www.tablecheck.com/zh-TW/mutsuki-miyakojima/reserve" class="cta cta-o">線上預約</a>
     </div>
@@ -620,6 +647,25 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
     <div class="lnflex">
       <div class="lnflyer"><img src="assets/late_night_flyer.jpg" alt="夢月 深夜菜單 傳單" loading="lazy"></div>
       <div><div class="lngrid"><div class="ln"><img src="assets/late_ramen.jpg" alt="懷舊雞湯醬油拉麵" loading="lazy"><div><h3>懷舊雞湯醬油拉麵</h3><p>雞肉鮮味融入醬油湯頭，搭配細麵。令人懷念的一碗。</p><div class="pz">1,100日圓（含稅）<small>未稅 1,000日圓</small></div></div></div><div class="ln"><img src="assets/late_udon.jpg" alt="黑豬肉讚岐烏龍麵" loading="lazy"><div><h3>黑豬肉讚岐烏龍麵</h3><p>Q彈讚岐烏龍麵，鋪滿黑豬肉，搭配溫和高湯。</p><div class="pz">880日圓（含稅）<small>未稅 800日圓</small></div></div></div><div class="ln"><img src="assets/late_shimasoba.jpg" alt="夢月沖繩島麵" loading="lazy"><div><h3>夢月沖繩島麵</h3><p>清澈湯頭配沖繩麵、豬肉與魚板。清爽而有深度。</p><div class="pz">880日圓（含稅）<small>未稅 800日圓</small></div></div></div><div class="ln"><img src="assets/late_steak.jpg" alt="宵夜也提供牛排。" loading="lazy"><div><h3>宵夜也提供牛排。</h3></div></div></div><div class="lnhours"><b>深夜營業</b> 22:00〜翌日4:00（最後點餐 3:30）・週一公休<br>22點以後無需預約即可光臨。</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="delivery">
+  <div class="wrap rev">
+    <p class="eyebrow">DELIVERY / TAKEOUT</p>
+    <h2 class="stitle">夢月 外送菜單</h2>
+    <div class="rule"></div>
+    <p class="slead">將夢月的美味送到府上、飯店或派對會場。<br>提供拼盤、牛排套餐與單點料理。</p>
+    <div class="dvflex">
+      <div class="dvflyer"><img src="assets/delivery_menu.jpg" alt="夢月 外送菜單" loading="lazy"></div>
+      <div>
+        <div class="dvset"><div class="dvcard"><img src="assets/delivery_kinsei.jpg" alt="金星 夢月招牌拼盤（參考圖片）" loading="lazy"><div><h3>金星</h3><p>夢月招牌拼盤</p><div class="pz" style="font-size:1.2rem">10,800日圓（含稅）<small>未稅 10,000日圓</small></div></div></div><div class="dvcard"><img src="assets/delivery_suisei.jpg" alt="水星 主廚精選拼盤（參考圖片）" loading="lazy"><div><h3>水星</h3><p>主廚精選拼盤</p><div class="pz" style="font-size:1.2rem">5,400日圓（含稅）<small>未稅 5,000日圓</small></div></div></div></div>
+        <h4>套餐（皆附飯糰）</h4><ul><li><span>黑毛和牛菲力牛排套餐 100g</span><span class="pz">3,780日圓（含稅）<small>未稅 3,500日圓</small></span></li><li><span>黑毛和牛菲力牛排套餐 200g</span><span class="pz">5,940日圓（含稅）<small>未稅 5,500日圓</small></span></li><li><span>黑毛和牛沙朗套餐 100g</span><span class="pz">3,780日圓（含稅）<small>未稅 3,500日圓</small></span></li><li><span>黑毛和牛沙朗套餐 200g</span><span class="pz">5,940日圓（含稅）<small>未稅 5,500日圓</small></span></li><li><span>馬肉腹胸肉牛排 100g</span><span class="pz">5,400日圓（含稅）<small>未稅 5,000日圓</small></span></li><li><span>燉牛肉套餐</span><span class="pz">1,296日圓（含稅）<small>未稅 1,200日圓</small></span></li></ul>
+        <h4>單點菜單</h4><ul><li><span>天草大王土雞炙燒</span><span class="pz">1,296日圓（含稅）<small>未稅 1,200日圓</small></span></li><li><span>新鮮炙燒肝</span><span class="pz">1,296日圓（含稅）<small>未稅 1,200日圓</small></span></li><li><span>天草大王土雞胗燒</span><span class="pz">864日圓（含稅）<small>未稅 800日圓</small></span></li><li><span>丹波黑毛豆</span><span class="pz">648日圓（含稅）<small>未稅 600日圓</small></span></li><li><span>飯糰</span><span class="pz">540日圓（含稅）<small>未稅 500日圓</small></span></li><li><span>天草大王土雞排</span><span class="pz">1,080日圓（含稅）<small>未稅 1,000日圓</small></span></li><li><span>馬肉刺身3種拼盤</span><span class="pz">3,240日圓（含稅）<small>未稅 3,000日圓</small></span></li><li><span>內臟天婦羅</span><span class="pz">1,080日圓（含稅）<small>未稅 1,000日圓</small></span></li><li><span>蒜香炒飯</span><span class="pz">1,296日圓（含稅）<small>未稅 1,200日圓</small></span></li></ul>
+        <p class="dvnote">價格含稅（輕減稅率8%）。外送區域與時間請來電確認。</p>
+        <div class="dvbtn"><a href="tel:09082922774">電話訂購 090-8292-2774</a><a class="g" href="https://line.me/R/ti/p/@931bofos" target="_blank" rel="noopener">LINE訂購</a></div>
+      </div>
     </div>
   </div>
 </section>

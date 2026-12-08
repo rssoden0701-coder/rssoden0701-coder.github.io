@@ -548,6 +548,32 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
 #latenight .lnhours b{color:#d9b866}
 @media(max-width:860px){#latenight .lnflex{grid-template-columns:1fr}#latenight .lnflyer{max-width:420px;margin:0 auto}}
 @media(max-width:520px){#latenight .ln{grid-template-columns:1fr}#latenight .ln img{height:180px}}
+
+/* delivery */
+#delivery{background:#111414;color:#fff}
+#delivery .stitle,#latenight .stitle{color:#fff}
+#delivery ul{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}
+@media(max-width:600px){#delivery ul{grid-template-columns:1fr}}
+#delivery .slead{color:rgba(255,255,255,.78)}
+#delivery .dvflex{display:grid;grid-template-columns:1fr 1.5fr;gap:36px;margin-top:48px;align-items:start}
+#delivery .dvflyer img{width:100%;border:1px solid rgba(201,168,92,.45);display:block}
+#delivery .dvset{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#delivery .dvcard{border:1px solid rgba(201,168,92,.35);background:rgba(255,255,255,.02)}
+#delivery .dvcard img{width:100%;height:150px;object-fit:cover;display:block}
+#delivery .dvcard div{padding:10px 12px}
+#delivery .dvcard h3{color:#d9b866;font-size:1.3rem;margin:0}
+#delivery .dvcard p{margin:2px 0 6px;font-size:.85rem;opacity:.85}
+#delivery h4{color:#d9b866;font-size:1rem;letter-spacing:.08em;margin:24px 0 8px;border-bottom:1px solid rgba(201,168,92,.35);padding-bottom:6px}
+#delivery ul{list-style:none;margin:0;padding:0}
+#delivery li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dotted rgba(255,255,255,.12);font-size:.92rem}
+#delivery .pz{color:#e6c77a;white-space:nowrap;text-align:right}
+#delivery .pz small{display:block;font-size:.7rem;opacity:.75;color:#fff}
+#delivery .dvnote{font-size:.8rem;opacity:.75;margin-top:10px}
+#delivery .dvbtn{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+#delivery .dvbtn a{flex:1;min-width:160px;text-align:center;padding:12px;border:1px solid #c9a85c;color:#e6c77a;text-decoration:none;letter-spacing:.08em}
+#delivery .dvbtn a.g{background:#06c755;border-color:#06c755;color:#fff}
+@media(max-width:860px){#delivery .dvflex{grid-template-columns:1fr}#delivery .dvflyer{max-width:420px;margin:0 auto}}
+@media(max-width:520px){#delivery .dvset{grid-template-columns:1fr}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HFSMMRGY03"></script>
@@ -589,6 +615,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
     <div class="hero-cta">
       <a href="#special" class="cta cta-g" data-until="2026-12-29T00:00:00+09:00">Christmas & Year-End Plans</a>
       <a href="#latenight" class="cta cta-g">Late Night Menu</a>
+      <a href="#delivery" class="cta cta-g">Delivery</a>
       <a href="#course" class="cta cta-g">See the winter courses</a>
       <a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve" class="cta cta-o">Reserve online</a>
     </div>
@@ -620,6 +647,25 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
     <div class="lnflex">
       <div class="lnflyer"><img src="assets/late_night_flyer.jpg" alt="Mutsuki late night menu flyer" loading="lazy"></div>
       <div><div class="lngrid"><div class="ln"><img src="assets/late_ramen.jpg" alt="Classic Chicken Shoyu Ramen" loading="lazy"><div><h3>Classic Chicken Shoyu Ramen</h3><p>Thin noodles in a soy-sauce broth rich with chicken flavor. A nostalgic bowl.</p><div class="pz">¥1,100 (tax incl.)<small>¥1,000 excl. tax</small></div></div></div><div class="ln"><img src="assets/late_udon.jpg" alt="Sanuki Udon with Kurobuta Pork" loading="lazy"><div><h3>Sanuki Udon with Kurobuta Pork</h3><p>Firm Sanuki udon topped generously with Kurobuta pork in a gentle dashi.</p><div class="pz">¥880 (tax incl.)<small>¥800 excl. tax</small></div></div></div><div class="ln"><img src="assets/late_shimasoba.jpg" alt="Mutsuki Shima Soba (Okinawan Noodles)" loading="lazy"><div><h3>Mutsuki Shima Soba (Okinawan Noodles)</h3><p>Okinawan noodles in a clear broth with pork and kamaboko. Light yet deep.</p><div class="pz">¥880 (tax incl.)<small>¥800 excl. tax</small></div></div></div><div class="ln"><img src="assets/late_steak.jpg" alt="Steak is also available to finish your night." loading="lazy"><div><h3>Steak is also available to finish your night.</h3></div></div></div><div class="lnhours"><b>Late night</b> 10 PM – 4 AM (L.O. 3:30 AM) · Closed Mondays<br>Walk-ins welcome after 10 PM.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="delivery">
+  <div class="wrap rev">
+    <p class="eyebrow">DELIVERY / TAKEOUT</p>
+    <h2 class="stitle">Mutsuki Delivery Menu</h2>
+    <div class="rule"></div>
+    <p class="slead">Enjoy Mutsuki at home, at your hotel or at your party.<br>Hors d'oeuvre platters, steak sets and à la carte dishes delivered.</p>
+    <div class="dvflex">
+      <div class="dvflyer"><img src="assets/delivery_menu.jpg" alt="Mutsuki delivery menu" loading="lazy"></div>
+      <div>
+        <div class="dvset"><div class="dvcard"><img src="assets/delivery_kinsei.jpg" alt="Kinsei (Venus) Mutsuki signature platter（Reference image）" loading="lazy"><div><h3>Kinsei (Venus)</h3><p>Mutsuki signature platter</p><div class="pz" style="font-size:1.2rem">¥10,800 (tax incl.)<small>¥10,000 excl. tax</small></div></div></div><div class="dvcard"><img src="assets/delivery_suisei.jpg" alt="Suisei (Mercury) Chef's choice platter（Reference image）" loading="lazy"><div><h3>Suisei (Mercury)</h3><p>Chef's choice platter</p><div class="pz" style="font-size:1.2rem">¥5,400 (tax incl.)<small>¥5,000 excl. tax</small></div></div></div></div>
+        <h4>Set menu (all with rice balls)</h4><ul><li><span>Kuroge Wagyu fillet steak set 100g</span><span class="pz">¥3,780 (tax incl.)<small>¥3,500 excl. tax</small></span></li><li><span>Kuroge Wagyu fillet steak set 200g</span><span class="pz">¥5,940 (tax incl.)<small>¥5,500 excl. tax</small></span></li><li><span>Kuroge Wagyu sirloin set 100g</span><span class="pz">¥3,780 (tax incl.)<small>¥3,500 excl. tax</small></span></li><li><span>Kuroge Wagyu sirloin set 200g</span><span class="pz">¥5,940 (tax incl.)<small>¥5,500 excl. tax</small></span></li><li><span>Horse meat kainomi steak 100g</span><span class="pz">¥5,400 (tax incl.)<small>¥5,000 excl. tax</small></span></li><li><span>Beef stew set</span><span class="pz">¥1,296 (tax incl.)<small>¥1,200 excl. tax</small></span></li></ul>
+        <h4>À la carte</h4><ul><li><span>Amakusa Daio chicken tataki</span><span class="pz">¥1,296 (tax incl.)<small>¥1,200 excl. tax</small></span></li><li><span>Fresh seared liver</span><span class="pz">¥1,296 (tax incl.)<small>¥1,200 excl. tax</small></span></li><li><span>Grilled Amakusa Daio chicken gizzards</span><span class="pz">¥864 (tax incl.)<small>¥800 excl. tax</small></span></li><li><span>Tamba black edamame</span><span class="pz">¥648 (tax incl.)<small>¥600 excl. tax</small></span></li><li><span>Rice ball</span><span class="pz">¥540 (tax incl.)<small>¥500 excl. tax</small></span></li><li><span>Amakusa Daio chicken steak</span><span class="pz">¥1,080 (tax incl.)<small>¥1,000 excl. tax</small></span></li><li><span>Horse sashimi, 3 kinds</span><span class="pz">¥3,240 (tax incl.)<small>¥3,000 excl. tax</small></span></li><li><span>Offal tempura</span><span class="pz">¥1,080 (tax incl.)<small>¥1,000 excl. tax</small></span></li><li><span>Garlic rice</span><span class="pz">¥1,296 (tax incl.)<small>¥1,200 excl. tax</small></span></li></ul>
+        <p class="dvnote">Prices include 8% consumption tax (reduced rate). Please call to confirm delivery area and time.</p>
+        <div class="dvbtn"><a href="tel:09082922774">Order by phone 090-8292-2774</a><a class="g" href="https://line.me/R/ti/p/@931bofos" target="_blank" rel="noopener">Order via LINE</a></div>
+      </div>
     </div>
   </div>
 </section>

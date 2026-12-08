@@ -548,6 +548,32 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
 #latenight .lnhours b{color:#d9b866}
 @media(max-width:860px){#latenight .lnflex{grid-template-columns:1fr}#latenight .lnflyer{max-width:420px;margin:0 auto}}
 @media(max-width:520px){#latenight .ln{grid-template-columns:1fr}#latenight .ln img{height:180px}}
+
+/* delivery */
+#delivery{background:#111414;color:#fff}
+#delivery .stitle,#latenight .stitle{color:#fff}
+#delivery ul{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}
+@media(max-width:600px){#delivery ul{grid-template-columns:1fr}}
+#delivery .slead{color:rgba(255,255,255,.78)}
+#delivery .dvflex{display:grid;grid-template-columns:1fr 1.5fr;gap:36px;margin-top:48px;align-items:start}
+#delivery .dvflyer img{width:100%;border:1px solid rgba(201,168,92,.45);display:block}
+#delivery .dvset{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#delivery .dvcard{border:1px solid rgba(201,168,92,.35);background:rgba(255,255,255,.02)}
+#delivery .dvcard img{width:100%;height:150px;object-fit:cover;display:block}
+#delivery .dvcard div{padding:10px 12px}
+#delivery .dvcard h3{color:#d9b866;font-size:1.3rem;margin:0}
+#delivery .dvcard p{margin:2px 0 6px;font-size:.85rem;opacity:.85}
+#delivery h4{color:#d9b866;font-size:1rem;letter-spacing:.08em;margin:24px 0 8px;border-bottom:1px solid rgba(201,168,92,.35);padding-bottom:6px}
+#delivery ul{list-style:none;margin:0;padding:0}
+#delivery li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dotted rgba(255,255,255,.12);font-size:.92rem}
+#delivery .pz{color:#e6c77a;white-space:nowrap;text-align:right}
+#delivery .pz small{display:block;font-size:.7rem;opacity:.75;color:#fff}
+#delivery .dvnote{font-size:.8rem;opacity:.75;margin-top:10px}
+#delivery .dvbtn{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+#delivery .dvbtn a{flex:1;min-width:160px;text-align:center;padding:12px;border:1px solid #c9a85c;color:#e6c77a;text-decoration:none;letter-spacing:.08em}
+#delivery .dvbtn a.g{background:#06c755;border-color:#06c755;color:#fff}
+@media(max-width:860px){#delivery .dvflex{grid-template-columns:1fr}#delivery .dvflyer{max-width:420px;margin:0 auto}}
+@media(max-width:520px){#delivery .dvset{grid-template-columns:1fr}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HFSMMRGY03"></script>
@@ -589,6 +615,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
     <div class="hero-cta">
       <a href="#special" class="cta cta-g" data-until="2026-12-29T00:00:00+09:00">Natale & Fine anno</a>
       <a href="#latenight" class="cta cta-g">Menu notturno</a>
+      <a href="#delivery" class="cta cta-g">Delivery</a>
       <a href="#course" class="cta cta-g">Vedi i menù invernali</a>
       <a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve" class="cta cta-o">Prenota online</a>
     </div>
@@ -620,6 +647,25 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
     <div class="lnflex">
       <div class="lnflyer"><img src="assets/late_night_flyer.jpg" alt="Volantino menu notturno Mutsuki" loading="lazy"></div>
       <div><div class="lngrid"><div class="ln"><img src="assets/late_ramen.jpg" alt="Ramen classico al pollo e shoyu" loading="lazy"><div><h3>Ramen classico al pollo e shoyu</h3><p>Noodles sottili in brodo di soia ricco del sapore del pollo. Una ciotola nostalgica.</p><div class="pz">¥1.100 (IVA incl.)<small>¥1.000 + tasse</small></div></div></div><div class="ln"><img src="assets/late_udon.jpg" alt="Sanuki udon con maiale Kurobuta" loading="lazy"><div><h3>Sanuki udon con maiale Kurobuta</h3><p>Udon Sanuki al dente con abbondante maiale Kurobuta in un dashi delicato.</p><div class="pz">¥880 (IVA incl.)<small>¥800 + tasse</small></div></div></div><div class="ln"><img src="assets/late_shimasoba.jpg" alt="Shima soba di Mutsuki (noodles di Okinawa)" loading="lazy"><div><h3>Shima soba di Mutsuki (noodles di Okinawa)</h3><p>Noodles di Okinawa in brodo limpido con maiale e kamaboko. Leggero e saporito.</p><div class="pz">¥880 (IVA incl.)<small>¥800 + tasse</small></div></div></div><div class="ln"><img src="assets/late_steak.jpg" alt="Disponibile anche la bistecca per chiudere la serata." loading="lazy"><div><h3>Disponibile anche la bistecca per chiudere la serata.</h3></div></div></div><div class="lnhours"><b>Notturno</b> 22:00 – 4:00 (ultimo ordine 3:30) · Chiuso il lunedì<br>Dopo le 22:00 si entra anche senza prenotazione.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="delivery">
+  <div class="wrap rev">
+    <p class="eyebrow">DELIVERY / TAKEOUT</p>
+    <h2 class="stitle">Menu delivery di Mutsuki</h2>
+    <div class="rule"></div>
+    <p class="slead">Il gusto di Mutsuki a casa, in hotel o alla tua festa.<br>Vassoi di antipasti, set di bistecca e piatti alla carta.</p>
+    <div class="dvflex">
+      <div class="dvflyer"><img src="assets/delivery_menu.jpg" alt="Menu delivery Mutsuki" loading="lazy"></div>
+      <div>
+        <div class="dvset"><div class="dvcard"><img src="assets/delivery_kinsei.jpg" alt="Kinsei (Venere) Il vassoio classico di Mutsuki（Immagine indicativa）" loading="lazy"><div><h3>Kinsei (Venere)</h3><p>Il vassoio classico di Mutsuki</p><div class="pz" style="font-size:1.2rem">¥10,800 (IVA incl.)<small>¥10,000 + tasse</small></div></div></div><div class="dvcard"><img src="assets/delivery_suisei.jpg" alt="Suisei (Mercurio) Vassoio a scelta dello chef（Immagine indicativa）" loading="lazy"><div><h3>Suisei (Mercurio)</h3><p>Vassoio a scelta dello chef</p><div class="pz" style="font-size:1.2rem">¥5,400 (IVA incl.)<small>¥5,000 + tasse</small></div></div></div></div>
+        <h4>Set (tutti con onigiri)</h4><ul><li><span>Set bistecca di filetto Wagyu Kuroge 100g</span><span class="pz">¥3,780 (IVA incl.)<small>¥3,500 + tasse</small></span></li><li><span>Set bistecca di filetto Wagyu Kuroge 200g</span><span class="pz">¥5,940 (IVA incl.)<small>¥5,500 + tasse</small></span></li><li><span>Set controfiletto Wagyu Kuroge 100g</span><span class="pz">¥3,780 (IVA incl.)<small>¥3,500 + tasse</small></span></li><li><span>Set controfiletto Wagyu Kuroge 200g</span><span class="pz">¥5,940 (IVA incl.)<small>¥5,500 + tasse</small></span></li><li><span>Bistecca kainomi di cavallo 100g</span><span class="pz">¥5,400 (IVA incl.)<small>¥5,000 + tasse</small></span></li><li><span>Set stufato di manzo</span><span class="pz">¥1,296 (IVA incl.)<small>¥1,200 + tasse</small></span></li></ul>
+        <h4>Alla carta</h4><ul><li><span>Tataki di pollo Amakusa Daio</span><span class="pz">¥1,296 (IVA incl.)<small>¥1,200 + tasse</small></span></li><li><span>Fegato fresco scottato</span><span class="pz">¥1,296 (IVA incl.)<small>¥1,200 + tasse</small></span></li><li><span>Ventrigli di pollo Amakusa Daio alla griglia</span><span class="pz">¥864 (IVA incl.)<small>¥800 + tasse</small></span></li><li><span>Edamame neri di Tamba</span><span class="pz">¥648 (IVA incl.)<small>¥600 + tasse</small></span></li><li><span>Onigiri</span><span class="pz">¥540 (IVA incl.)<small>¥500 + tasse</small></span></li><li><span>Bistecca di pollo Amakusa Daio</span><span class="pz">¥1,080 (IVA incl.)<small>¥1,000 + tasse</small></span></li><li><span>Carpaccio di cavallo, 3 tagli</span><span class="pz">¥3,240 (IVA incl.)<small>¥3,000 + tasse</small></span></li><li><span>Tempura di frattaglie</span><span class="pz">¥1,080 (IVA incl.)<small>¥1,000 + tasse</small></span></li><li><span>Riso all'aglio</span><span class="pz">¥1,296 (IVA incl.)<small>¥1,200 + tasse</small></span></li></ul>
+        <p class="dvnote">Prezzi comprensivi di imposta all'8% (aliquota ridotta). Chiamaci per zona e orari di consegna.</p>
+        <div class="dvbtn"><a href="tel:09082922774">Ordina al telefono 090-8292-2774</a><a class="g" href="https://line.me/R/ti/p/@931bofos" target="_blank" rel="noopener">Ordina su LINE</a></div>
+      </div>
     </div>
   </div>
 </section>
