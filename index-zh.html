@@ -298,7 +298,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
 @media(max-width:860px){.wc{grid-template-columns:1fr;gap:20px;max-width:520px;margin:44px auto 0}}
 @media(max-width:420px){.wc .bd{padding:22px 18px 24px}.wc .prow{flex-direction:column;align-items:stretch}.wc .rbtn{text-align:center}}
 /* seasonal special (Christmas / year-end) */
-#special{background:var(--navy2);color:#fff}
+#special{background:var(--navy2);color:#fff}#yearend{background:var(--navy);color:#fff}#yearend .stitle{color:#fff}#yearend .slead{color:rgba(255,255,255,.78)}#yearend .rule{background:var(--gold)}#yearend .wc .w{border-color:var(--gold);box-shadow:0 0 40px rgba(201,169,97,.16)}#yearend .wc .ph .tag.red{background:#b8463a;color:#fff}
 #special .stitle{color:#fff}
 #special .slead{color:rgba(255,255,255,.78)}
 #special .wc .w.xmas{border-color:var(--gold);box-shadow:0 0 40px rgba(201,169,97,.16)}
@@ -616,14 +616,29 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
       <a href="#special" class="cta cta-g" data-until="2026-12-29T00:00:00+09:00">聖誕・忘年會方案</a>
       <a href="#latenight" class="cta cta-g">深夜菜單</a>
       <a href="#delivery" class="cta cta-g">外送</a>
-      <a href="#course" class="cta cta-g">查看冬季限定套餐</a>
+      <a href="#yearend" class="cta cta-g" data-until="2027-01-06T00:00:00+09:00">年末年初晚餐</a>
+      <a href="#course" class="cta cta-g" data-from="2027-01-06T00:00:00+09:00">查看冬季限定套餐</a>
       <a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" href="https://www.tablecheck.com/zh-TW/mutsuki-miyakojima/reserve" class="cta cta-o">線上預約</a>
     </div>
     <p class="hero-note">16:00〜翌日4:00／不定期公休</p>
     <div class="rsv-note" data-until="2027-01-26T00:00:00+09:00"><b>年末年初・1月營業時間</b><ul><li data-until="2027-01-06T00:00:00+09:00"><em>12/27（日）〜1/5（二）</em>營業時間為<em>11:00〜翌日4:00</em>（提供午餐）。</li><li data-until="2027-01-11T00:00:00+09:00"><em>1/10（日）</em>臨時公休。</li><li data-until="2027-01-18T00:00:00+09:00"><em>1/13（三）〜1/17（日）</em>冬季休業。</li><li data-until="2027-01-26T00:00:00+09:00"><em>1/25（一）</em>公休。</li></ul></div>
-    <div class="rsv-note"><b>預約須知</b><ul><li>本店採<em>完全預約制</em>。</li><li>當日預約受理至<em>18:00</em>，18:00以後不接受當日預約。</li><li><em>22:00以後</em>為單點營業，無需預約即可入店。</li></ul></div>
+    <div class="rsv-note"><b>預約須知</b><ul><li>本店採<em>完全預約制</em>。</li><li>當日預約受理至<em><span data-until="2027-01-06T00:00:00+09:00">15:00</span><span data-from="2027-01-06T00:00:00+09:00">18:00</span></em>，<span data-until="2027-01-06T00:00:00+09:00">15:00</span><span data-from="2027-01-06T00:00:00+09:00">18:00</span>以後不接受當日預約。</li><li><em>22:00以後</em>為單點營業，無需預約即可入店。</li></ul></div>
   </div>
 </div>
+
+<section id="yearend" data-until="2027-01-06T00:00:00+09:00">
+  <div class="wrap rev">
+    <p class="eyebrow">YEAR-END &amp; NEW YEAR SPECIAL</p>
+    <h2 class="stitle">年末年初 特別晚餐</h2>
+    <div class="rule"></div>
+    <p class="slead">12月27日～1月5日，推出年末年初限定的特別晚餐。<br>宮古島居民來店確認後享半價。</p>
+    <div class="wc">
+      <div class="w"><div class="ph"><span class="tag red">12/27～1/5</span><img src="assets/winter_sirloin.jpg" alt="年末年初特別企劃 飽足牛排晚餐套餐" loading="lazy"></div><div class="bd"><div class="org">YEAR-END STEAK DINNER</div><h3>年末年初特別企劃<br>飽足牛排晚餐套餐</h3><div class="cnt">附湯品＋飯糰　完全預約制</div><ol><li>黑毛和牛菲力牛排（100g／200g）</li><li>黑毛和牛沙朗牛排（100g／200g）</li><li>馬肉Kainomi牛排（100g／200g）</li><li>天草大王土雞炙燒排（100g／200g）</li><li>湯品</li><li>飯糰（加550日圓可改為蒜香炒飯）</li></ol><p class="nt">※牛排請從4種中選擇1種。線上預約受理18:00～20:30入店。價格為每位。</p><div class="add"><b>島民優惠</b>宮古島居民來店確認後享半價。</div><div class="prow"><div class="pr"><small>菲力 200g</small>17,600<span>日圓（含稅）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="fillet200" href="https://www.tablecheck.com/zh-TW/mutsuki-miyakojima/reserve" class="rbtn">預約此套餐</a></div><div class="prow"><div class="pr"><small>菲力 100g</small>8,800<span>日圓（含稅）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="fillet100" href="https://www.tablecheck.com/zh-TW/mutsuki-miyakojima/reserve" class="rbtn">預約此套餐</a></div><div class="prow"><div class="pr"><small>沙朗 200g</small>17,600<span>日圓（含稅）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="sirloin200" href="https://www.tablecheck.com/zh-TW/mutsuki-miyakojima/reserve" class="rbtn">預約此套餐</a></div><div class="prow"><div class="pr"><small>沙朗 100g</small>8,800<span>日圓（含稅）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="sirloin100" href="https://www.tablecheck.com/zh-TW/mutsuki-miyakojima/reserve" class="rbtn">預約此套餐</a></div><div class="prow"><div class="pr"><small>馬肉Kainomi 200g</small>22,000<span>日圓（含稅）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="kainomi200" href="https://www.tablecheck.com/zh-TW/mutsuki-miyakojima/reserve" class="rbtn">預約此套餐</a></div><div class="prow"><div class="pr"><small>馬肉Kainomi 100g</small>11,000<span>日圓（含稅）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="kainomi100" href="https://www.tablecheck.com/zh-TW/mutsuki-miyakojima/reserve" class="rbtn">預約此套餐</a></div><div class="prow"><div class="pr"><small>天草大王 200g</small>13,200<span>日圓（含稅）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="amakusa200" href="https://www.tablecheck.com/zh-TW/mutsuki-miyakojima/reserve" class="rbtn">預約此套餐</a></div><div class="prow"><div class="pr"><small>天草大王 100g</small>6,600<span>日圓（含稅）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="amakusa100" href="https://www.tablecheck.com/zh-TW/mutsuki-miyakojima/reserve" class="rbtn">預約此套餐</a></div></div></div>
+      <div class="w"><div class="ph"><span class="tag red">12/27～1/5</span><img src="assets/winter_sukiyaki.jpg" alt="年末年初特別企劃 絕品鍋物套餐" loading="lazy"></div><div class="bd"><div class="org">YEAR-END HOT POT</div><h3>年末年初特別企劃<br>絕品鍋物套餐</h3><div class="cnt">每種2人份起　完全預約制</div><ol><li>特選黑豬涮涮鍋 或 特選黑毛和牛壽喜燒</li><li>收尾：蕎麥麵或烏龍麵＋白飯</li></ol><p class="nt">※2人份起訂。線上預約受理18:00～20:30入店。價格為每位。</p><div class="add"><b>島民優惠</b>宮古島居民來店確認後享半價。</div><div class="prow"><div class="pr"><small>黑豬涮涮鍋（1人份）</small>6,600<span>日圓（含稅）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="shabu" href="https://www.tablecheck.com/zh-TW/mutsuki-miyakojima/reserve" class="rbtn">預約此套餐</a></div><div class="prow"><div class="pr"><small>和牛壽喜燒（1人份）</small>8,800<span>日圓（含稅）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="suki" href="https://www.tablecheck.com/zh-TW/mutsuki-miyakojima/reserve" class="rbtn">預約此套餐</a></div></div></div>
+    </div>
+    <p class="wnote">標示價格為一般價格（含稅）。島民優惠（半價）於來店確認後適用。期間內冬季限定套餐暫停，1月6日（三）起恢復。</p>
+  </div>
+</section>
 
 <section id="special">
   <div class="wrap rev">
@@ -671,7 +686,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
   </div>
 </section>
 
-<section id="course">
+<section id="course" data-from="2027-01-06T00:00:00+09:00">
   <div class="wrap rev">
     <div class="tac"><span class="badge">至2027年2月28日</span></div>
     <p class="eyebrow">WINTER LIMITED COURSE</p>
@@ -785,7 +800,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
     <div class="rule"></div>
     <div class="itab">
       <dl>
-        <dt>店名</dt><dd>夢月 MUTSUKI</dd><dt>地址</dt><dd>〒906-0013 沖繩縣宮古島市平良下里65-2 FC1大樓1F<br><span style="font-size:13px;color:#8b9099">公設市場旁</span></dd><dt>營業時間</dt><dd><b>16:00〜翌日4:00</b><br><span style="font-size:13px;color:#8b9099">公休日：不定期</span></dd><dt>座位</dt><dd>16席（吧檯8席・4人包廂2間）</dd><dt>預約</dt><dd>完全預約制。可線上預約（TableCheck）或電話預約。<br>當日預約受理至18:00（18:00以後不接受當日預約）。22:00以後單點營業，無需預約即可入店。<br>壽喜燒・涮涮鍋套餐兩位起訂。</dd><dt>付款方式</dt><dd>現金・信用卡・PayPay</dd>
+        <dt>店名</dt><dd>夢月 MUTSUKI</dd><dt>地址</dt><dd>〒906-0013 沖繩縣宮古島市平良下里65-2 FC1大樓1F<br><span style="font-size:13px;color:#8b9099">公設市場旁</span></dd><dt>營業時間</dt><dd><b>16:00〜翌日4:00</b><br><span style="font-size:13px;color:#8b9099">公休日：不定期</span></dd><dt>座位</dt><dd>16席（吧檯8席・4人包廂2間）</dd><dt>預約</dt><dd>完全預約制。可線上預約（TableCheck）或電話預約。<br>當日預約受理至<span data-until="2027-01-06T00:00:00+09:00">15:00</span><span data-from="2027-01-06T00:00:00+09:00">18:00</span>（<span data-until="2027-01-06T00:00:00+09:00">15:00</span><span data-from="2027-01-06T00:00:00+09:00">18:00</span>以後不接受當日預約）。22:00以後單點營業，無需預約即可入店。<br>壽喜燒・涮涮鍋套餐兩位起訂。</dd><dt>付款方式</dt><dd>現金・信用卡・PayPay</dd>
         <dt>電話</dt><dd><a href="tel:09082922774" style="color:#1a2744;font-family:var(--num);font-size:17px">+81 90-8292-2774</a></dd>
       </dl>
     </div>
@@ -800,7 +815,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
   <div class="narrow">
     <img src="assets/logo-mark-gold_0efc1207.png" alt="夢月 MUTSUKI" style="width:112px;margin:0 auto 26px">
     <h2>宮古島的冬夜，<br>在夢月。</h2>
-    <p>冬季限定套餐供應至2027年2月28日。請線上或電話預約。完全預約制・當日預約至18:00（22:00以後單點無需預約）。</p>
+    <p>冬季限定套餐供應至2027年2月28日。請線上或電話預約。完全預約制・當日預約至<span data-until="2027-01-06T00:00:00+09:00">15:00</span><span data-from="2027-01-06T00:00:00+09:00">18:00</span>（22:00以後單點無需預約）。</p>
     <div class="row">
       <a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" href="https://www.tablecheck.com/zh-TW/mutsuki-miyakojima/reserve" class="cta cta-g">線上預約</a>
       <a href="tel:09082922774" class="cta cta-o">電話預約</a>
@@ -823,7 +838,7 @@ setTimeout(()=>document.querySelectorAll('.rev:not(.in)').forEach(e=>e.classList
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="tablecheck.com"]');if(a&&typeof gtag==='function'){gtag('event','conversion',{'send_to':'AW-18316049919/zyA8CMm5ibMdEP_74p1E'});}});
 </script>
 <script>
-(function(){var t=new Date();document.querySelectorAll('[data-until]').forEach(function(el){if(t>new Date(el.getAttribute('data-until')))el.style.display='none';});var s=document.getElementById('special');if(s&&!s.querySelector('.w:not([style*="none"])'))s.style.display='none';})();
+(function(){var t=new Date();document.querySelectorAll('[data-until]').forEach(function(el){if(t>new Date(el.getAttribute('data-until')))el.style.display='none';});document.querySelectorAll('[data-from]').forEach(function(el){if(t<new Date(el.getAttribute('data-from')))el.style.display='none';});var s=document.getElementById('special');if(s&&!s.querySelector('.w:not([style*="none"])'))s.style.display='none';})();
 </script>
 </body>
 </html>

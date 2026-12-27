@@ -298,7 +298,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
 @media(max-width:860px){.wc{grid-template-columns:1fr;gap:20px;max-width:520px;margin:44px auto 0}}
 @media(max-width:420px){.wc .bd{padding:22px 18px 24px}.wc .prow{flex-direction:column;align-items:stretch}.wc .rbtn{text-align:center}}
 /* seasonal special (Christmas / year-end) */
-#special{background:var(--navy2);color:#fff}
+#special{background:var(--navy2);color:#fff}#yearend{background:var(--navy);color:#fff}#yearend .stitle{color:#fff}#yearend .slead{color:rgba(255,255,255,.78)}#yearend .rule{background:var(--gold)}#yearend .wc .w{border-color:var(--gold);box-shadow:0 0 40px rgba(201,169,97,.16)}#yearend .wc .ph .tag.red{background:#b8463a;color:#fff}
 #special .stitle{color:#fff}
 #special .slead{color:rgba(255,255,255,.78)}
 #special .wc .w.xmas{border-color:var(--gold);box-shadow:0 0 40px rgba(201,169,97,.16)}
@@ -616,14 +616,29 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
       <a href="#special" class="cta cta-g" data-until="2026-12-29T00:00:00+09:00">크리스마스・송년회 플랜</a>
       <a href="#latenight" class="cta cta-g">심야 메뉴</a>
       <a href="#delivery" class="cta cta-g">딜리버리</a>
-      <a href="#course" class="cta cta-g">겨울 한정 코스 보기</a>
+      <a href="#yearend" class="cta cta-g" data-until="2027-01-06T00:00:00+09:00">연말연시 디너</a>
+      <a href="#course" class="cta cta-g" data-from="2027-01-06T00:00:00+09:00">겨울 한정 코스 보기</a>
       <a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" href="https://www.tablecheck.com/ko/mutsuki-miyakojima/reserve" class="cta cta-o">온라인 예약</a>
     </div>
     <p class="hero-note">16:00~다음 날 4:00 · 부정기 휴무</p>
     <div class="rsv-note" data-until="2027-01-26T00:00:00+09:00"><b>연말연시·1월 영업 안내</b><ul><li data-until="2027-01-06T00:00:00+09:00"><em>12/27(일)~1/5(화)</em>은 <em>11:00~다음 날 4:00</em> 영업합니다(점심 영업 있음).</li><li data-until="2027-01-11T00:00:00+09:00"><em>1/10(일)</em>은 임시 휴업합니다.</li><li data-until="2027-01-18T00:00:00+09:00"><em>1/13(수)~1/17(일)</em>은 동계 휴업합니다.</li><li data-until="2027-01-26T00:00:00+09:00"><em>1/25(월)</em>은 휴무입니다.</li></ul></div>
-    <div class="rsv-note"><b>예약 안내</b><ul><li><em>완전 예약제</em>입니다.</li><li>당일 예약은 <em>18:00까지</em> 받습니다. 18:00 이후에는 당일 예약을 받지 않습니다.</li><li><em>22:00 이후</em>는 알라카르트 영업으로, 예약 없이도 방문하실 수 있습니다.</li></ul></div>
+    <div class="rsv-note"><b>예약 안내</b><ul><li><em>완전 예약제</em>입니다.</li><li>당일 예약은 <em><span data-until="2027-01-06T00:00:00+09:00">15:00</span><span data-from="2027-01-06T00:00:00+09:00">18:00</span>까지</em> 받습니다. <span data-until="2027-01-06T00:00:00+09:00">15:00</span><span data-from="2027-01-06T00:00:00+09:00">18:00</span> 이후에는 당일 예약을 받지 않습니다.</li><li><em>22:00 이후</em>는 알라카르트 영업으로, 예약 없이도 방문하실 수 있습니다.</li></ul></div>
   </div>
 </div>
+
+<section id="yearend" data-until="2027-01-06T00:00:00+09:00">
+  <div class="wrap rev">
+    <p class="eyebrow">YEAR-END &amp; NEW YEAR SPECIAL</p>
+    <h2 class="stitle">연말연시 특별 디너</h2>
+    <div class="rule"></div>
+    <p class="slead">12월 27일~1월 5일에는 연말연시 한정 특별 디너를 준비했습니다.<br>미야코지마 주민은 방문 시 확인 후 반값입니다.</p>
+    <div class="wc">
+      <div class="w"><div class="ph"><span class="tag red">12/27~1/5</span><img src="assets/winter_sirloin.jpg" alt="연말연시 특별 기획 든든한 스테이크 디너 코스" loading="lazy"></div><div class="bd"><div class="org">YEAR-END STEAK DINNER</div><h3>연말연시 특별 기획<br>든든한 스테이크 디너 코스</h3><div class="cnt">수프＋주먹밥 포함　완전 예약제</div><ol><li>구로게 와규 안심 스테이크(100g／200g)</li><li>구로게 와규 등심 스테이크(100g／200g)</li><li>말고기 카이노미 스테이크(100g／200g)</li><li>아마쿠사 다이오 토종닭 타타키 스테이크(100g／200g)</li><li>수프</li><li>주먹밥(갈릭 라이스 변경 +550엔)</li></ol><p class="nt">※ 스테이크는 4종 중 1가지를 선택해 주세요. 온라인 예약은 18:00~20:30 방문으로 받습니다. 1인 가격입니다.</p><div class="add"><b>섬 주민 할인</b>미야코지마 주민은 방문 시 확인 후 반값입니다.</div><div class="prow"><div class="pr"><small>안심 200g</small>17,600<span>엔(세금 포함)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="fillet200" href="https://www.tablecheck.com/ko/mutsuki-miyakojima/reserve" class="rbtn">이 코스 예약</a></div><div class="prow"><div class="pr"><small>안심 100g</small>8,800<span>엔(세금 포함)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="fillet100" href="https://www.tablecheck.com/ko/mutsuki-miyakojima/reserve" class="rbtn">이 코스 예약</a></div><div class="prow"><div class="pr"><small>등심 200g</small>17,600<span>엔(세금 포함)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="sirloin200" href="https://www.tablecheck.com/ko/mutsuki-miyakojima/reserve" class="rbtn">이 코스 예약</a></div><div class="prow"><div class="pr"><small>등심 100g</small>8,800<span>엔(세금 포함)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="sirloin100" href="https://www.tablecheck.com/ko/mutsuki-miyakojima/reserve" class="rbtn">이 코스 예약</a></div><div class="prow"><div class="pr"><small>말고기 카이노미 200g</small>22,000<span>엔(세금 포함)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="kainomi200" href="https://www.tablecheck.com/ko/mutsuki-miyakojima/reserve" class="rbtn">이 코스 예약</a></div><div class="prow"><div class="pr"><small>말고기 카이노미 100g</small>11,000<span>엔(세금 포함)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="kainomi100" href="https://www.tablecheck.com/ko/mutsuki-miyakojima/reserve" class="rbtn">이 코스 예약</a></div><div class="prow"><div class="pr"><small>아마쿠사 다이오 200g</small>13,200<span>엔(세금 포함)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="amakusa200" href="https://www.tablecheck.com/ko/mutsuki-miyakojima/reserve" class="rbtn">이 코스 예약</a></div><div class="prow"><div class="pr"><small>아마쿠사 다이오 100g</small>6,600<span>엔(세금 포함)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="amakusa100" href="https://www.tablecheck.com/ko/mutsuki-miyakojima/reserve" class="rbtn">이 코스 예약</a></div></div></div>
+      <div class="w"><div class="ph"><span class="tag red">12/27~1/5</span><img src="assets/winter_sukiyaki.jpg" alt="연말연시 특별 기획 전골 코스" loading="lazy"></div><div class="bd"><div class="org">YEAR-END HOT POT</div><h3>연말연시 특별 기획<br>전골 코스</h3><div class="cnt">각 2인분부터　완전 예약제</div><ol><li>특선 흑돼지 샤브샤브 또는 특선 구로게 와규 스키야키</li><li>마무리: 소바 또는 우동＋밥</li></ol><p class="nt">※ 2인분부터 주문 가능합니다. 온라인 예약은 18:00~20:30 방문으로 받습니다. 1인 가격입니다.</p><div class="add"><b>섬 주민 할인</b>미야코지마 주민은 방문 시 확인 후 반값입니다.</div><div class="prow"><div class="pr"><small>흑돼지 샤브샤브(1인분)</small>6,600<span>엔(세금 포함)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="shabu" href="https://www.tablecheck.com/ko/mutsuki-miyakojima/reserve" class="rbtn">이 코스 예약</a></div><div class="prow"><div class="pr"><small>와규 스키야키(1인분)</small>8,800<span>엔(세금 포함)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="suki" href="https://www.tablecheck.com/ko/mutsuki-miyakojima/reserve" class="rbtn">이 코스 예약</a></div></div></div>
+    </div>
+    <p class="wnote">표시 가격은 정상 가격(세금 포함)입니다. 섬 주민 할인(반값)은 방문 시 확인 후 적용됩니다. 기간 중 겨울 한정 코스는 쉬며 1월 6일(수)부터 재개합니다.</p>
+  </div>
+</section>
 
 <section id="special">
   <div class="wrap rev">
@@ -671,7 +686,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
   </div>
 </section>
 
-<section id="course">
+<section id="course" data-from="2027-01-06T00:00:00+09:00">
   <div class="wrap rev">
     <div class="tac"><span class="badge">2027년 2월 28일까지</span></div>
     <p class="eyebrow">WINTER LIMITED COURSE</p>
@@ -785,7 +800,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
     <div class="rule"></div>
     <div class="itab">
       <dl>
-        <dt>상호</dt><dd>무츠키 MUTSUKI (夢月)</dd><dt>주소</dt><dd>〒906-0013 오키나와현 미야코지마시 히라라 시모자토 65-2 FC1빌딩 1F<br><span style="font-size:13px;color:#8b9099">공설시장 바로 근처</span></dd><dt>영업시간</dt><dd><b>16:00~다음 날 4:00</b><br><span style="font-size:13px;color:#8b9099">정기휴일: 부정기</span></dd><dt>좌석</dt><dd>16석(카운터 8석·4인 개별실 2실)</dd><dt>예약</dt><dd>완전 예약제. 온라인 예약(TableCheck) 또는 전화로 받습니다.<br>당일 예약은 18:00까지(18:00 이후 당일 예약 불가). 22:00 이후 알라카르트 영업은 예약 없이 방문 가능합니다.<br>스키야키·샤브샤브 코스는 2인부터.</dd><dt>결제</dt><dd>현금·신용카드·PayPay</dd>
+        <dt>상호</dt><dd>무츠키 MUTSUKI (夢月)</dd><dt>주소</dt><dd>〒906-0013 오키나와현 미야코지마시 히라라 시모자토 65-2 FC1빌딩 1F<br><span style="font-size:13px;color:#8b9099">공설시장 바로 근처</span></dd><dt>영업시간</dt><dd><b>16:00~다음 날 4:00</b><br><span style="font-size:13px;color:#8b9099">정기휴일: 부정기</span></dd><dt>좌석</dt><dd>16석(카운터 8석·4인 개별실 2실)</dd><dt>예약</dt><dd>완전 예약제. 온라인 예약(TableCheck) 또는 전화로 받습니다.<br>당일 예약은 <span data-until="2027-01-06T00:00:00+09:00">15:00</span><span data-from="2027-01-06T00:00:00+09:00">18:00</span>까지(<span data-until="2027-01-06T00:00:00+09:00">15:00</span><span data-from="2027-01-06T00:00:00+09:00">18:00</span> 이후 당일 예약 불가). 22:00 이후 알라카르트 영업은 예약 없이 방문 가능합니다.<br>스키야키·샤브샤브 코스는 2인부터.</dd><dt>결제</dt><dd>현금·신용카드·PayPay</dd>
         <dt>전화</dt><dd><a href="tel:09082922774" style="color:#1a2744;font-family:var(--num);font-size:17px">+81 90-8292-2774</a></dd>
       </dl>
     </div>
@@ -800,7 +815,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
   <div class="narrow">
     <img src="assets/logo-mark-gold_0efc1207.png" alt="夢月 MUTSUKI" style="width:112px;margin:0 auto 26px">
     <h2>미야코지마의 겨울밤,<br>무츠키에서.</h2>
-    <p>겨울 한정 코스는 2027년 2월 28일까지. 예약은 온라인 또는 전화로. 완전 예약제·당일 예약은 18:00까지(22:00 이후 알라카르트는 예약 불필요).</p>
+    <p>겨울 한정 코스는 2027년 2월 28일까지. 예약은 온라인 또는 전화로. 완전 예약제·당일 예약은 <span data-until="2027-01-06T00:00:00+09:00">15:00</span><span data-from="2027-01-06T00:00:00+09:00">18:00</span>까지(22:00 이후 알라카르트는 예약 불필요).</p>
     <div class="row">
       <a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" href="https://www.tablecheck.com/ko/mutsuki-miyakojima/reserve" class="cta cta-g">온라인 예약</a>
       <a href="tel:09082922774" class="cta cta-o">전화 예약</a>
@@ -823,7 +838,7 @@ setTimeout(()=>document.querySelectorAll('.rev:not(.in)').forEach(e=>e.classList
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="tablecheck.com"]');if(a&&typeof gtag==='function'){gtag('event','conversion',{'send_to':'AW-18316049919/zyA8CMm5ibMdEP_74p1E'});}});
 </script>
 <script>
-(function(){var t=new Date();document.querySelectorAll('[data-until]').forEach(function(el){if(t>new Date(el.getAttribute('data-until')))el.style.display='none';});var s=document.getElementById('special');if(s&&!s.querySelector('.w:not([style*="none"])'))s.style.display='none';})();
+(function(){var t=new Date();document.querySelectorAll('[data-until]').forEach(function(el){if(t>new Date(el.getAttribute('data-until')))el.style.display='none';});document.querySelectorAll('[data-from]').forEach(function(el){if(t<new Date(el.getAttribute('data-from')))el.style.display='none';});var s=document.getElementById('special');if(s&&!s.querySelector('.w:not([style*="none"])'))s.style.display='none';})();
 </script>
 </body>
 </html>

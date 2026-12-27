@@ -298,7 +298,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
 @media(max-width:860px){.wc{grid-template-columns:1fr;gap:20px;max-width:520px;margin:44px auto 0}}
 @media(max-width:420px){.wc .bd{padding:22px 18px 24px}.wc .prow{flex-direction:column;align-items:stretch}.wc .rbtn{text-align:center}}
 /* seasonal special (Christmas / year-end) */
-#special{background:var(--navy2);color:#fff}
+#special{background:var(--navy2);color:#fff}#yearend{background:var(--navy);color:#fff}#yearend .stitle{color:#fff}#yearend .slead{color:rgba(255,255,255,.78)}#yearend .rule{background:var(--gold)}#yearend .wc .w{border-color:var(--gold);box-shadow:0 0 40px rgba(201,169,97,.16)}#yearend .wc .ph .tag.red{background:#b8463a;color:#fff}
 #special .stitle{color:#fff}
 #special .slead{color:rgba(255,255,255,.78)}
 #special .wc .w.xmas{border-color:var(--gold);box-shadow:0 0 40px rgba(201,169,97,.16)}
@@ -616,14 +616,29 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
       <a href="#special" class="cta cta-g" data-until="2026-12-29T00:00:00+09:00">クリスマス・忘年会プラン</a>
       <a href="#latenight" class="cta cta-g">深夜メニュー</a>
       <a href="#delivery" class="cta cta-g">デリバリー</a>
-      <a href="#course" class="cta cta-g">冬季限定コースを見る</a>
+      <a href="#yearend" class="cta cta-g" data-until="2027-01-06T00:00:00+09:00">年末年始ディナー</a>
+      <a href="#course" class="cta cta-g" data-from="2027-01-06T00:00:00+09:00">冬季限定コースを見る</a>
       <a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" href="https://www.tablecheck.com/ja/mutsuki-miyakojima/reserve" class="cta cta-o">オンラインで予約する</a>
     </div>
     <p class="hero-note">16:00〜翌4:00／不定休</p>
     <div class="rsv-note" data-until="2027-01-26T00:00:00+09:00"><b>年末年始・1月の営業について</b><ul><li data-until="2027-01-06T00:00:00+09:00"><em>12/27（日）〜1/5（火）</em>は<em>11:00〜翌4:00</em>の営業です（ランチ営業あり）。</li><li data-until="2027-01-11T00:00:00+09:00"><em>1/10（日）</em>は臨時休業いたします。</li><li data-until="2027-01-18T00:00:00+09:00"><em>1/13（水）〜1/17（日）</em>は冬季休業いたします。</li><li data-until="2027-01-26T00:00:00+09:00"><em>1/25（月）</em>は店休日です。</li></ul></div>
-    <div class="rsv-note"><b>ご予約について</b><ul><li><em>完全予約制</em>です。</li><li>当日のご予約は<em>18:00まで</em>。18:00以降の当日予約は承っておりません。</li><li><em>22:00以降</em>はアラカルト営業のため、ご予約なしでもご来店いただけます。</li></ul></div>
+    <div class="rsv-note"><b>ご予約について</b><ul><li><em>完全予約制</em>です。</li><li>当日のご予約は<em><span data-until="2027-01-06T00:00:00+09:00">15:00</span><span data-from="2027-01-06T00:00:00+09:00">18:00</span>まで</em>。<span data-until="2027-01-06T00:00:00+09:00">15:00</span><span data-from="2027-01-06T00:00:00+09:00">18:00</span>以降の当日予約は承っておりません。</li><li><em>22:00以降</em>はアラカルト営業のため、ご予約なしでもご来店いただけます。</li></ul></div>
   </div>
 </div>
+
+<section id="yearend" data-until="2027-01-06T00:00:00+09:00">
+  <div class="wrap rev">
+    <p class="eyebrow">YEAR-END &amp; NEW YEAR SPECIAL</p>
+    <h2 class="stitle">年末年始 特別ディナー</h2>
+    <div class="rule"></div>
+    <p class="slead">12月27日〜1月5日は、年末年始だけの特別ディナーをご用意しました。<br>島民の方は、ご来店時の確認で半額になります。</p>
+    <div class="wc">
+      <div class="w"><div class="ph"><span class="tag red">12/27〜1/5</span><img src="assets/winter_sirloin.jpg" alt="年末年始特別企画 満腹ステーキディナーコース" loading="lazy"></div><div class="bd"><div class="org">YEAR-END STEAK DINNER</div><h3>年末年始特別企画<br>満腹ステーキディナーコース</h3><div class="cnt">スープ＋おにぎり付き　完全予約制</div><ol><li>黒毛和牛ヒレステーキ（100g／200g）</li><li>黒毛和牛サーロインステーキ（100g／200g）</li><li>馬肉カイノミステーキ（100g／200g）</li><li>天草大王地鶏タタキステーキ（100g／200g）</li><li>スープ</li><li>おにぎり（＋550円でガーリックライスに変更可）</li></ol><p class="nt">※ステーキは上記4種から1つお選びください。ネット予約は18:00〜20:30のご来店で承ります。価格は1名様あたりです。</p><div class="add"><b>島民割</b>宮古島在住の方は、ご来店時に確認のうえ半額になります。</div><div class="prow"><div class="pr"><small>ヒレ 200g</small>17,600<span>円（税込）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="fillet200" href="https://www.tablecheck.com/ja/mutsuki-miyakojima/reserve" class="rbtn">このコースを予約</a></div><div class="prow"><div class="pr"><small>ヒレ 100g</small>8,800<span>円（税込）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="fillet100" href="https://www.tablecheck.com/ja/mutsuki-miyakojima/reserve" class="rbtn">このコースを予約</a></div><div class="prow"><div class="pr"><small>サーロイン 200g</small>17,600<span>円（税込）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="sirloin200" href="https://www.tablecheck.com/ja/mutsuki-miyakojima/reserve" class="rbtn">このコースを予約</a></div><div class="prow"><div class="pr"><small>サーロイン 100g</small>8,800<span>円（税込）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="sirloin100" href="https://www.tablecheck.com/ja/mutsuki-miyakojima/reserve" class="rbtn">このコースを予約</a></div><div class="prow"><div class="pr"><small>馬肉カイノミ 200g</small>22,000<span>円（税込）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="kainomi200" href="https://www.tablecheck.com/ja/mutsuki-miyakojima/reserve" class="rbtn">このコースを予約</a></div><div class="prow"><div class="pr"><small>馬肉カイノミ 100g</small>11,000<span>円（税込）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="kainomi100" href="https://www.tablecheck.com/ja/mutsuki-miyakojima/reserve" class="rbtn">このコースを予約</a></div><div class="prow"><div class="pr"><small>天草大王 200g</small>13,200<span>円（税込）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="amakusa200" href="https://www.tablecheck.com/ja/mutsuki-miyakojima/reserve" class="rbtn">このコースを予約</a></div><div class="prow"><div class="pr"><small>天草大王 100g</small>6,600<span>円（税込）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="amakusa100" href="https://www.tablecheck.com/ja/mutsuki-miyakojima/reserve" class="rbtn">このコースを予約</a></div></div></div>
+      <div class="w"><div class="ph"><span class="tag red">12/27〜1/5</span><img src="assets/winter_sukiyaki.jpg" alt="年末年始特別企画 絶品鍋コース" loading="lazy"></div><div class="bd"><div class="org">YEAR-END HOT POT</div><h3>年末年始特別企画<br>絶品鍋コース</h3><div class="cnt">各2人前から　完全予約制</div><ol><li>特選黒豚しゃぶしゃぶ または 特選黒毛和牛すき焼き</li><li>〆：そば または うどん＋ごはん</li></ol><p class="nt">※2名様以上からのご注文です。ネット予約は18:00〜20:30のご来店で承ります。価格は1名様あたりです。</p><div class="add"><b>島民割</b>宮古島在住の方は、ご来店時に確認のうえ半額になります。</div><div class="prow"><div class="pr"><small>黒豚しゃぶしゃぶ（1人前）</small>6,600<span>円（税込）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="shabu" href="https://www.tablecheck.com/ja/mutsuki-miyakojima/reserve" class="rbtn">このコースを予約</a></div><div class="prow"><div class="pr"><small>黒毛和牛すき焼き（1人前）</small>8,800<span>円（税込）</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="suki" href="https://www.tablecheck.com/ja/mutsuki-miyakojima/reserve" class="rbtn">このコースを予約</a></div></div></div>
+    </div>
+    <p class="wnote">表示価格は通常価格（税込）です。島民割（半額）はご来店時に確認のうえ適用します。期間中、冬季限定コースはお休みし、1月6日（水）から再開します。</p>
+  </div>
+</section>
 
 <section id="special">
   <div class="wrap rev">
@@ -671,7 +686,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
   </div>
 </section>
 
-<section id="course">
+<section id="course" data-from="2027-01-06T00:00:00+09:00">
   <div class="wrap rev">
     <div class="tac"><span class="badge">2027年2月28日まで</span></div>
     <p class="eyebrow">WINTER LIMITED COURSE</p>
@@ -785,7 +800,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
     <div class="rule"></div>
     <div class="itab">
       <dl>
-        <dt>店名</dt><dd>夢月 MUTSUKI（むつき）</dd><dt>住所</dt><dd>〒906-0013　沖縄県宮古島市平良下里65-2　FC1ビル 1F<br><span style="font-size:13px;color:#8b9099">公設市場すぐ近く</span></dd><dt>営業時間</dt><dd><b>16:00〜翌4:00</b><br><span style="font-size:13px;color:#8b9099">定休日：不定休</span></dd><dt>席数</dt><dd>16席（カウンター8席・4名個室×2室）</dd><dt>ご予約</dt><dd>完全予約制。オンライン予約（TableCheck）またはお電話で承ります。<br>当日のご予約は18:00まで（18:00以降の当日予約は不可）。22:00以降のアラカルト営業はご予約なしでもご来店いただけます。<br>すき焼き・しゃぶしゃぶコースは2名様から。</dd><dt>お支払い</dt><dd>現金・クレジットカード・PayPay</dd>
+        <dt>店名</dt><dd>夢月 MUTSUKI（むつき）</dd><dt>住所</dt><dd>〒906-0013　沖縄県宮古島市平良下里65-2　FC1ビル 1F<br><span style="font-size:13px;color:#8b9099">公設市場すぐ近く</span></dd><dt>営業時間</dt><dd><b>16:00〜翌4:00</b><br><span style="font-size:13px;color:#8b9099">定休日：不定休</span></dd><dt>席数</dt><dd>16席（カウンター8席・4名個室×2室）</dd><dt>ご予約</dt><dd>完全予約制。オンライン予約（TableCheck）またはお電話で承ります。<br>当日のご予約は<span data-until="2027-01-06T00:00:00+09:00">15:00</span><span data-from="2027-01-06T00:00:00+09:00">18:00</span>まで（<span data-until="2027-01-06T00:00:00+09:00">15:00</span><span data-from="2027-01-06T00:00:00+09:00">18:00</span>以降の当日予約は不可）。22:00以降のアラカルト営業はご予約なしでもご来店いただけます。<br>すき焼き・しゃぶしゃぶコースは2名様から。</dd><dt>お支払い</dt><dd>現金・クレジットカード・PayPay</dd>
         <dt>お電話</dt><dd><a href="tel:09082922774" style="color:#1a2744;font-family:var(--num);font-size:17px">090-8292-2774</a></dd>
       </dl>
     </div>
@@ -800,7 +815,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
   <div class="narrow">
     <img src="assets/logo-mark-gold_0efc1207.png" alt="夢月 MUTSUKI" style="width:112px;margin:0 auto 26px">
     <h2>宮古島の冬の夜に、<br>夢月のひと皿を。</h2>
-    <p>冬季限定コースは 2027年2月28日まで。ご予約はオンラインまたはお電話で。 完全予約制・当日のご予約は18:00まで（22:00以降のアラカルトはご予約不要）。</p>
+    <p>冬季限定コースは 2027年2月28日まで。ご予約はオンラインまたはお電話で。 完全予約制・当日のご予約は<span data-until="2027-01-06T00:00:00+09:00">15:00</span><span data-from="2027-01-06T00:00:00+09:00">18:00</span>まで（22:00以降のアラカルトはご予約不要）。</p>
     <div class="row">
       <a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" href="https://www.tablecheck.com/ja/mutsuki-miyakojima/reserve" class="cta cta-g">オンラインで予約する</a>
       <a href="tel:09082922774" class="cta cta-o">電話で予約する</a>
@@ -823,7 +838,7 @@ setTimeout(()=>document.querySelectorAll('.rev:not(.in)').forEach(e=>e.classList
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="tablecheck.com"]');if(a&&typeof gtag==='function'){gtag('event','conversion',{'send_to':'AW-18316049919/zyA8CMm5ibMdEP_74p1E'});}});
 </script>
 <script>
-(function(){var t=new Date();document.querySelectorAll('[data-until]').forEach(function(el){if(t>new Date(el.getAttribute('data-until')))el.style.display='none';});var s=document.getElementById('special');if(s&&!s.querySelector('.w:not([style*="none"])'))s.style.display='none';})();
+(function(){var t=new Date();document.querySelectorAll('[data-until]').forEach(function(el){if(t>new Date(el.getAttribute('data-until')))el.style.display='none';});document.querySelectorAll('[data-from]').forEach(function(el){if(t<new Date(el.getAttribute('data-from')))el.style.display='none';});var s=document.getElementById('special');if(s&&!s.querySelector('.w:not([style*="none"])'))s.style.display='none';})();
 </script>
 </body>
 </html>

@@ -298,7 +298,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
 @media(max-width:860px){.wc{grid-template-columns:1fr;gap:20px;max-width:520px;margin:44px auto 0}}
 @media(max-width:420px){.wc .bd{padding:22px 18px 24px}.wc .prow{flex-direction:column;align-items:stretch}.wc .rbtn{text-align:center}}
 /* seasonal special (Christmas / year-end) */
-#special{background:var(--navy2);color:#fff}
+#special{background:var(--navy2);color:#fff}#yearend{background:var(--navy);color:#fff}#yearend .stitle{color:#fff}#yearend .slead{color:rgba(255,255,255,.78)}#yearend .rule{background:var(--gold)}#yearend .wc .w{border-color:var(--gold);box-shadow:0 0 40px rgba(201,169,97,.16)}#yearend .wc .ph .tag.red{background:#b8463a;color:#fff}
 #special .stitle{color:#fff}
 #special .slead{color:rgba(255,255,255,.78)}
 #special .wc .w.xmas{border-color:var(--gold);box-shadow:0 0 40px rgba(201,169,97,.16)}
@@ -616,14 +616,29 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
       <a href="#special" class="cta cta-g" data-until="2026-12-29T00:00:00+09:00">Christmas & Year-End Plans</a>
       <a href="#latenight" class="cta cta-g">Late Night Menu</a>
       <a href="#delivery" class="cta cta-g">Delivery</a>
-      <a href="#course" class="cta cta-g">See the winter courses</a>
+      <a href="#yearend" class="cta cta-g" data-until="2027-01-06T00:00:00+09:00">Year-end dinner</a>
+      <a href="#course" class="cta cta-g" data-from="2027-01-06T00:00:00+09:00">See the winter courses</a>
       <a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve" class="cta cta-o">Reserve online</a>
     </div>
     <p class="hero-note">Open 4:00 PM – 4:00 AM · Irregular holidays</p>
     <div class="rsv-note" data-until="2027-01-26T00:00:00+09:00"><b>Year-end & January hours</b><ul><li data-until="2027-01-06T00:00:00+09:00"><em>Dec 27 (Sun) – Jan 5 (Tue)</em>: open <em>11:00 AM – 4:00 AM</em>, lunch included.</li><li data-until="2027-01-11T00:00:00+09:00">We will be <em>closed on Jan 10 (Sun)</em>.</li><li data-until="2027-01-18T00:00:00+09:00"><em>Winter break: Jan 13 (Wed) – Jan 17 (Sun)</em>.</li><li data-until="2027-01-26T00:00:00+09:00">We will be <em>closed on Jan 25 (Mon)</em>.</li></ul></div>
-    <div class="rsv-note"><b>Reservations</b><ul><li><em>Reservations are required.</em></li><li>Same-day reservations are accepted <em>until 6:00 PM</em>. We cannot accept same-day bookings after 6:00 PM.</li><li><em>From 10:00 PM</em>, à la carte only — walk-ins welcome, no reservation needed.</li></ul></div>
+    <div class="rsv-note"><b>Reservations</b><ul><li><em>Reservations are required.</em></li><li>Same-day reservations are accepted <em>until <span data-until="2027-01-06T00:00:00+09:00">3:00 PM</span><span data-from="2027-01-06T00:00:00+09:00">6:00 PM</span></em>. We cannot accept same-day bookings after <span data-until="2027-01-06T00:00:00+09:00">3:00 PM</span><span data-from="2027-01-06T00:00:00+09:00">6:00 PM</span>.</li><li><em>From 10:00 PM</em>, à la carte only — walk-ins welcome, no reservation needed.</li></ul></div>
   </div>
 </div>
+
+<section id="yearend" data-until="2027-01-06T00:00:00+09:00">
+  <div class="wrap rev">
+    <p class="eyebrow">YEAR-END &amp; NEW YEAR SPECIAL</p>
+    <h2 class="stitle">Year-End &amp; New Year Dinner</h2>
+    <div class="rule"></div>
+    <p class="slead">From 27 December to 5 January, we serve a special holiday dinner.<br>Miyakojima residents get half price (confirmed on arrival).</p>
+    <div class="wc">
+      <div class="w"><div class="ph"><span class="tag red">Dec 27 – Jan 5</span><img src="assets/winter_sirloin.jpg" alt="Year-End Special Hearty Steak Dinner Course" loading="lazy"></div><div class="bd"><div class="org">YEAR-END STEAK DINNER</div><h3>Year-End Special<br>Hearty Steak Dinner Course</h3><div class="cnt">With soup and rice ball. Reservations required</div><ol><li>Kuroge Wagyu fillet steak (100g / 200g)</li><li>Kuroge Wagyu sirloin steak (100g / 200g)</li><li>Horse kainomi (flap) steak (100g / 200g)</li><li>Amakusa Daio chicken tataki steak (100g / 200g)</li><li>Soup</li><li>Rice ball (change to garlic rice +550 yen)</li></ol><p class="nt">* Choose one of the four steaks. Online bookings for arrival 18:00–20:30. Price is per person.</p><div class="add"><b>Islander discount</b>Miyakojima residents pay half price, confirmed on arrival.</div><div class="prow"><div class="pr"><small>Fillet 200g</small>17,600<span>yen (tax incl.)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="fillet200" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve" class="rbtn">Reserve this course</a></div><div class="prow"><div class="pr"><small>Fillet 100g</small>8,800<span>yen (tax incl.)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="fillet100" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve" class="rbtn">Reserve this course</a></div><div class="prow"><div class="pr"><small>Sirloin 200g</small>17,600<span>yen (tax incl.)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="sirloin200" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve" class="rbtn">Reserve this course</a></div><div class="prow"><div class="pr"><small>Sirloin 100g</small>8,800<span>yen (tax incl.)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="sirloin100" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve" class="rbtn">Reserve this course</a></div><div class="prow"><div class="pr"><small>Horse kainomi 200g</small>22,000<span>yen (tax incl.)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="kainomi200" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve" class="rbtn">Reserve this course</a></div><div class="prow"><div class="pr"><small>Horse kainomi 100g</small>11,000<span>yen (tax incl.)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="kainomi100" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve" class="rbtn">Reserve this course</a></div><div class="prow"><div class="pr"><small>Amakusa Daio 200g</small>13,200<span>yen (tax incl.)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="amakusa200" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve" class="rbtn">Reserve this course</a></div><div class="prow"><div class="pr"><small>Amakusa Daio 100g</small>6,600<span>yen (tax incl.)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="amakusa100" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve" class="rbtn">Reserve this course</a></div></div></div>
+      <div class="w"><div class="ph"><span class="tag red">Dec 27 – Jan 5</span><img src="assets/winter_sukiyaki.jpg" alt="Year-End Special Hot Pot Course" loading="lazy"></div><div class="bd"><div class="org">YEAR-END HOT POT</div><h3>Year-End Special<br>Hot Pot Course</h3><div class="cnt">From 2 servings. Reservations required</div><ol><li>Premium Kurobuta pork shabu-shabu or premium Kuroge Wagyu sukiyaki</li><li>To finish: soba or udon + rice</li></ol><p class="nt">* Minimum 2 servings. Online bookings for arrival 18:00–20:30. Price is per person.</p><div class="add"><b>Islander discount</b>Miyakojima residents pay half price, confirmed on arrival.</div><div class="prow"><div class="pr"><small>Kurobuta shabu-shabu (per person)</small>6,600<span>yen (tax incl.)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="shabu" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve" class="rbtn">Reserve this course</a></div><div class="prow"><div class="pr"><small>Wagyu sukiyaki (per person)</small>8,800<span>yen (tax incl.)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="suki" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve" class="rbtn">Reserve this course</a></div></div></div>
+    </div>
+    <p class="wnote">Prices shown are regular prices including tax. The islander half-price discount is applied after confirmation on arrival. Winter limited courses pause during this period and resume on 6 January (Wed).</p>
+  </div>
+</section>
 
 <section id="special">
   <div class="wrap rev">
@@ -671,7 +686,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
   </div>
 </section>
 
-<section id="course">
+<section id="course" data-from="2027-01-06T00:00:00+09:00">
   <div class="wrap rev">
     <div class="tac"><span class="badge">Until 28 February 2027</span></div>
     <p class="eyebrow">WINTER LIMITED COURSE</p>
@@ -785,7 +800,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
     <div class="rule"></div>
     <div class="itab">
       <dl>
-        <dt>Name</dt><dd>MUTSUKI (夢月)</dd><dt>Address</dt><dd>FC1 Building 1F, 65-2 Shimozato, Hirara<br>Miyakojima, Okinawa 906-0013<br><span style="font-size:13px;color:#8b9099">A short walk from the public market</span></dd><dt>Hours</dt><dd><b>4:00 PM – 4:00 AM</b><br><span style="font-size:13px;color:#8b9099">Irregular holidays</span></dd><dt>Seats</dt><dd>16 (8 counter seats, two private rooms for 4)</dd><dt>Reservations</dt><dd>Reservations required — online (TableCheck) or by phone.<br>Same-day reservations until 6:00 PM (no same-day bookings after 6:00 PM). From 10:00 PM, à la carte service — walk-ins welcome.<br>Sukiyaki and shabu-shabu courses are for two guests or more.</dd><dt>Payment</dt><dd>Cash · Credit cards · PayPay</dd>
+        <dt>Name</dt><dd>MUTSUKI (夢月)</dd><dt>Address</dt><dd>FC1 Building 1F, 65-2 Shimozato, Hirara<br>Miyakojima, Okinawa 906-0013<br><span style="font-size:13px;color:#8b9099">A short walk from the public market</span></dd><dt>Hours</dt><dd><b>4:00 PM – 4:00 AM</b><br><span style="font-size:13px;color:#8b9099">Irregular holidays</span></dd><dt>Seats</dt><dd>16 (8 counter seats, two private rooms for 4)</dd><dt>Reservations</dt><dd>Reservations required — online (TableCheck) or by phone.<br>Same-day reservations until <span data-until="2027-01-06T00:00:00+09:00">3:00 PM</span><span data-from="2027-01-06T00:00:00+09:00">6:00 PM</span> (no same-day bookings after <span data-until="2027-01-06T00:00:00+09:00">3:00 PM</span><span data-from="2027-01-06T00:00:00+09:00">6:00 PM</span>). From 10:00 PM, à la carte service — walk-ins welcome.<br>Sukiyaki and shabu-shabu courses are for two guests or more.</dd><dt>Payment</dt><dd>Cash · Credit cards · PayPay</dd>
         <dt>Phone</dt><dd><a href="tel:09082922774" style="color:#1a2744;font-family:var(--num);font-size:17px">+81 90-8292-2774</a></dd>
       </dl>
     </div>
@@ -800,7 +815,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
   <div class="narrow">
     <img src="assets/logo-mark-gold_0efc1207.png" alt="夢月 MUTSUKI" style="width:112px;margin:0 auto 26px">
     <h2>A winter night in Miyakojima,<br>at MUTSUKI.</h2>
-    <p>Winter limited courses are served until 28 February 2027. Reserve online or by phone. Reservations required; same-day bookings until 6:00 PM (walk-ins welcome for à la carte from 10:00 PM).</p>
+    <p>Winter limited courses are served until 28 February 2027. Reserve online or by phone. Reservations required; same-day bookings until <span data-until="2027-01-06T00:00:00+09:00">3:00 PM</span><span data-from="2027-01-06T00:00:00+09:00">6:00 PM</span> (walk-ins welcome for à la carte from 10:00 PM).</p>
     <div class="row">
       <a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve" class="cta cta-g">Reserve online</a>
       <a href="tel:09082922774" class="cta cta-o">Call to reserve</a>
@@ -823,7 +838,7 @@ setTimeout(()=>document.querySelectorAll('.rev:not(.in)').forEach(e=>e.classList
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="tablecheck.com"]');if(a&&typeof gtag==='function'){gtag('event','conversion',{'send_to':'AW-18316049919/zyA8CMm5ibMdEP_74p1E'});}});
 </script>
 <script>
-(function(){var t=new Date();document.querySelectorAll('[data-until]').forEach(function(el){if(t>new Date(el.getAttribute('data-until')))el.style.display='none';});var s=document.getElementById('special');if(s&&!s.querySelector('.w:not([style*="none"])'))s.style.display='none';})();
+(function(){var t=new Date();document.querySelectorAll('[data-until]').forEach(function(el){if(t>new Date(el.getAttribute('data-until')))el.style.display='none';});document.querySelectorAll('[data-from]').forEach(function(el){if(t<new Date(el.getAttribute('data-from')))el.style.display='none';});var s=document.getElementById('special');if(s&&!s.querySelector('.w:not([style*="none"])'))s.style.display='none';})();
 </script>
 </body>
 </html>
