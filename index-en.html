@@ -298,7 +298,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
 @media(max-width:860px){.wc{grid-template-columns:1fr;gap:20px;max-width:520px;margin:44px auto 0}}
 @media(max-width:420px){.wc .bd{padding:22px 18px 24px}.wc .prow{flex-direction:column;align-items:stretch}.wc .rbtn{text-align:center}}
 /* seasonal special (Christmas / year-end) */
-#special{background:var(--navy2);color:#fff}#yearend{background:var(--navy);color:#fff}#yearend .stitle{color:#fff}#yearend .slead{color:rgba(255,255,255,.78)}#yearend .rule{background:var(--gold)}#yearend .wc .w{border-color:var(--gold);box-shadow:0 0 40px rgba(201,169,97,.16)}#yearend .wc .ph .tag.red{background:#b8463a;color:#fff}
+#special{background:var(--navy2);color:#fff}#yearend{background:var(--navy);color:#fff}#ylunch{background:var(--navy2);color:#fff}#ylunch .stitle{color:#fff}#ylunch .slead{color:rgba(255,255,255,.78)}#ylunch .rule{background:var(--gold)}#ylunch .wc .ph .tag.red{background:#b8463a;color:#fff}#ylunch .isl{font-family:var(--num);font-size:24px;color:#e7a08f;font-weight:600;line-height:1.2;text-align:right;white-space:nowrap}#ylunch .isl small{font-family:var(--sans);font-size:11px;color:#e7a08f;margin-right:6px}#ylunch .pr s{color:rgba(255,255,255,.55)}#ylunch .flyers{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:720px;margin:36px auto 0}#ylunch .flyers img{width:100%;height:auto;display:block;border:1px solid rgba(201,169,97,.3)}@media(max-width:860px){#ylunch .flyers{grid-template-columns:1fr;max-width:420px}}#yearend .stitle{color:#fff}#yearend .slead{color:rgba(255,255,255,.78)}#yearend .rule{background:var(--gold)}#yearend .wc .w{border-color:var(--gold);box-shadow:0 0 40px rgba(201,169,97,.16)}#yearend .wc .ph .tag.red{background:#b8463a;color:#fff}
 #special .stitle{color:#fff}
 #special .slead{color:rgba(255,255,255,.78)}
 #special .wc .w.xmas{border-color:var(--gold);box-shadow:0 0 40px rgba(201,169,97,.16)}
@@ -616,6 +616,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
       <a href="#latenight" class="cta cta-g">Late Night Menu</a>
       <a href="#delivery" class="cta cta-g">Delivery</a>
       <a href="#yearend" class="cta cta-g" data-until="2027-01-06T00:00:00+09:00">Year-end dinner</a>
+      <a href="#ylunch" class="cta cta-g" data-until="2027-01-06T00:00:00+09:00">Year-end lunch</a>
       <a href="#course" class="cta cta-g" data-from="2027-01-06T00:00:00+09:00">See the winter courses</a>
       <a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve" class="cta cta-o">Reserve online</a>
     </div>
@@ -636,6 +637,22 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
       <div class="w"><div class="ph"><span class="tag red">Dec 27 – Jan 5</span><img src="assets/winter_sukiyaki.jpg" alt="Year-End Special Hot Pot Course" loading="lazy"></div><div class="bd"><div class="org">YEAR-END HOT POT</div><h3>Year-End Special<br>Hot Pot Course</h3><div class="cnt">From 2 servings. Reservations required</div><ol><li>Premium Kurobuta pork shabu-shabu or premium Kuroge Wagyu sukiyaki</li><li>To finish: soba or udon + rice</li></ol><p class="nt">* Minimum 2 servings. Online bookings for arrival 18:00–20:30. Price is per person.</p><div class="add"><b>Islander discount</b>Miyakojima residents pay half price, confirmed on arrival.</div><div class="prow"><div class="pr"><small>Kurobuta shabu-shabu (per person)</small>6,600<span>yen (tax incl.)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="shabu" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve/menu?menu_items=6b3097aff7e7d35d5544a65e" class="rbtn">Reserve this course</a></div><div class="prow"><div class="pr"><small>Wagyu sukiyaki (per person)</small>8,800<span>yen (tax incl.)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="suki" href="https://www.tablecheck.com/en/mutsuki-miyakojima/reserve/menu?menu_items=6b3097bc1c12fcf45f17942a" class="rbtn">Reserve this course</a></div></div></div>
     </div>
     <p class="wnote">Prices shown are regular prices including tax. The islander half-price discount is applied after confirmation on arrival. Winter limited courses pause during this period and resume on 6 January (Wed).</p>
+  </div>
+</section>
+
+<section id="ylunch" data-until="2027-01-06T00:00:00+09:00">
+  <div class="wrap rev">
+    <p class="eyebrow">YEAR-END &amp; NEW YEAR LUNCH</p>
+    <h2 class="stitle">Year-End &amp; New Year Lunch</h2>
+    <div class="rule"></div>
+    <p class="slead">From 27 December to 5 January, we are open for lunch.<br>Miyakojima residents get the steak set at half price.</p>
+    <div class="wc">
+      <div class="w"><div class="ph"><span class="tag red">Dec 27 – Jan 5</span><img src="assets/dinii/lunch_fillet.jpg" alt="Kuroge Wagyu Fillet / Sirloin Steak Set" loading="lazy"></div><div class="bd"><div class="org">STEAK LUNCH</div><h3>Kuroge Wagyu<br>Fillet / Sirloin Steak Set</h3><div class="cnt">11:00–14:00 · With rice and soup</div><ol><li>Kuroge Wagyu fillet or sirloin steak (120g–360g)</li><li>Rice (change to garlic rice +550 yen)</li><li>Soup</li></ol><p class="nt">* Same price for fillet and sirloin. Price per person, tax included. Photo for illustration.</p><div class="add"><b>Islander discount: half price</b>Miyakojima residents pay half price, confirmed on arrival.</div><div class="prow"><div class="pr"><small>120g</small>6,600<span>yen (tax incl.)</span></div><div class="isl"><small>Islander</small>3,300<span style="font-size:12px">yen (tax incl.)</span></div></div><div class="prow"><div class="pr"><small>180g</small>8,800<span>yen (tax incl.)</span></div><div class="isl"><small>Islander</small>4,400<span style="font-size:12px">yen (tax incl.)</span></div></div><div class="prow"><div class="pr"><small>240g</small>11,000<span>yen (tax incl.)</span></div><div class="isl"><small>Islander</small>5,500<span style="font-size:12px">yen (tax incl.)</span></div></div><div class="prow"><div class="pr"><small>300g</small>14,300<span>yen (tax incl.)</span></div><div class="isl"><small>Islander</small>7,150<span style="font-size:12px">yen (tax incl.)</span></div></div><div class="prow"><div class="pr"><small>360g</small>16,500<span>yen (tax incl.)</span></div><div class="isl"><small>Islander</small>8,250<span style="font-size:12px">yen (tax incl.)</span></div></div></div></div>
+      <div class="w"><div class="ph"><span class="tag red">Dec 27 – Jan 5</span><img src="assets/late_udon.jpg" alt="Late-night noodles for lunch" loading="lazy"></div><div class="bd"><div class="org">NOODLE LUNCH</div><h3>Late-night noodles<br>for lunch</h3><div class="cnt">11:00–15:00 · With rice ball</div><ol><li>Sanuki udon with Kurobuta pork set</li><li>Mutsuki meat shima soba set</li><li>Classic chicken chuka soba set</li></ol><p class="nt">* Prices include tax.</p><div class="prow"><div class="pr"><small>Kurobuta pork udon</small>1,100<span>yen (tax incl.)</span></div></div><div class="prow"><div class="pr"><small>Meat shima soba</small>1,100<span>yen (tax incl.)</span></div></div><div class="prow"><div class="pr"><small>Chicken chuka soba</small>1,320<span>yen (tax incl.)</span></div></div></div></div>
+    </div>
+    <div class="flyers"><img src="assets/yearend_lunch_steak.jpg" alt="" loading="lazy"><img src="assets/yearend_lunch_noodle.jpg" alt="" loading="lazy"></div>
+    <p class="wnote">For reservations and inquiries, please call 090-8292-2774. All prices include tax.</p>
+    <a href="tel:090-8292-2774" class="seatbtn">Call us</a>
   </div>
 </section>
 

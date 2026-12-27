@@ -298,7 +298,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
 @media(max-width:860px){.wc{grid-template-columns:1fr;gap:20px;max-width:520px;margin:44px auto 0}}
 @media(max-width:420px){.wc .bd{padding:22px 18px 24px}.wc .prow{flex-direction:column;align-items:stretch}.wc .rbtn{text-align:center}}
 /* seasonal special (Christmas / year-end) */
-#special{background:var(--navy2);color:#fff}#yearend{background:var(--navy);color:#fff}#yearend .stitle{color:#fff}#yearend .slead{color:rgba(255,255,255,.78)}#yearend .rule{background:var(--gold)}#yearend .wc .w{border-color:var(--gold);box-shadow:0 0 40px rgba(201,169,97,.16)}#yearend .wc .ph .tag.red{background:#b8463a;color:#fff}
+#special{background:var(--navy2);color:#fff}#yearend{background:var(--navy);color:#fff}#ylunch{background:var(--navy2);color:#fff}#ylunch .stitle{color:#fff}#ylunch .slead{color:rgba(255,255,255,.78)}#ylunch .rule{background:var(--gold)}#ylunch .wc .ph .tag.red{background:#b8463a;color:#fff}#ylunch .isl{font-family:var(--num);font-size:24px;color:#e7a08f;font-weight:600;line-height:1.2;text-align:right;white-space:nowrap}#ylunch .isl small{font-family:var(--sans);font-size:11px;color:#e7a08f;margin-right:6px}#ylunch .pr s{color:rgba(255,255,255,.55)}#ylunch .flyers{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:720px;margin:36px auto 0}#ylunch .flyers img{width:100%;height:auto;display:block;border:1px solid rgba(201,169,97,.3)}@media(max-width:860px){#ylunch .flyers{grid-template-columns:1fr;max-width:420px}}#yearend .stitle{color:#fff}#yearend .slead{color:rgba(255,255,255,.78)}#yearend .rule{background:var(--gold)}#yearend .wc .w{border-color:var(--gold);box-shadow:0 0 40px rgba(201,169,97,.16)}#yearend .wc .ph .tag.red{background:#b8463a;color:#fff}
 #special .stitle{color:#fff}
 #special .slead{color:rgba(255,255,255,.78)}
 #special .wc .w.xmas{border-color:var(--gold);box-shadow:0 0 40px rgba(201,169,97,.16)}
@@ -616,6 +616,7 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
       <a href="#latenight" class="cta cta-g">심야 메뉴</a>
       <a href="#delivery" class="cta cta-g">딜리버리</a>
       <a href="#yearend" class="cta cta-g" data-until="2027-01-06T00:00:00+09:00">연말연시 디너</a>
+      <a href="#ylunch" class="cta cta-g" data-until="2027-01-06T00:00:00+09:00">연말연시 런치</a>
       <a href="#course" class="cta cta-g" data-from="2027-01-06T00:00:00+09:00">겨울 한정 코스 보기</a>
       <a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" href="https://www.tablecheck.com/ko/mutsuki-miyakojima/reserve" class="cta cta-o">온라인 예약</a>
     </div>
@@ -636,6 +637,22 @@ footer .fb{color:#fff;font-family:var(--mincho);font-size:17px;letter-spacing:.2
       <div class="w"><div class="ph"><span class="tag red">12/27~1/5</span><img src="assets/winter_sukiyaki.jpg" alt="연말연시 특별 기획 전골 코스" loading="lazy"></div><div class="bd"><div class="org">YEAR-END HOT POT</div><h3>연말연시 특별 기획<br>전골 코스</h3><div class="cnt">각 2인분부터　완전 예약제</div><ol><li>특선 흑돼지 샤브샤브 또는 특선 구로게 와규 스키야키</li><li>마무리: 소바 또는 우동＋밥</li></ol><p class="nt">※ 2인분부터 주문 가능합니다. 온라인 예약은 18:00~20:30 방문으로 받습니다. 1인 가격입니다.</p><div class="add"><b>섬 주민 할인</b>미야코지마 주민은 방문 시 확인 후 반값입니다.</div><div class="prow"><div class="pr"><small>흑돼지 샤브샤브(1인분)</small>6,600<span>엔(세금 포함)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="shabu" href="https://www.tablecheck.com/ko/mutsuki-miyakojima/reserve/menu?menu_items=6b3097aff7e7d35d5544a65e" class="rbtn">이 코스 예약</a></div><div class="prow"><div class="pr"><small>와규 스키야키(1인분)</small>8,800<span>엔(세금 포함)</span></div><a onclick="gtag('event','reserve_click');" target="_blank" rel="noopener" data-tc="suki" href="https://www.tablecheck.com/ko/mutsuki-miyakojima/reserve/menu?menu_items=6b3097bc1c12fcf45f17942a" class="rbtn">이 코스 예약</a></div></div></div>
     </div>
     <p class="wnote">표시 가격은 정상 가격(세금 포함)입니다. 섬 주민 할인(반값)은 방문 시 확인 후 적용됩니다. 기간 중 겨울 한정 코스는 쉬며 1월 6일(수)부터 재개합니다.</p>
+  </div>
+</section>
+
+<section id="ylunch" data-until="2027-01-06T00:00:00+09:00">
+  <div class="wrap rev">
+    <p class="eyebrow">YEAR-END &amp; NEW YEAR LUNCH</p>
+    <h2 class="stitle">연말연시 특별 런치 영업</h2>
+    <div class="rule"></div>
+    <p class="slead">12월 27일~1월 5일에는 런치 영업을 합니다.<br>스테이크 세트는 미야코지마 주민이라면 반값입니다.</p>
+    <div class="wc">
+      <div class="w"><div class="ph"><span class="tag red">12/27~1/5</span><img src="assets/dinii/lunch_fillet.jpg" alt="구로게 와규 안심／등심 스테이크 세트" loading="lazy"></div><div class="bd"><div class="org">STEAK LUNCH</div><h3>구로게 와규<br>안심／등심 스테이크 세트</h3><div class="cnt">11:00~14:00　밥＋수프 포함</div><ol><li>구로게 와규 안심 또는 등심 스테이크(120g~360g)</li><li>밥(갈릭 라이스 변경 +550엔)</li><li>수프</li></ol><p class="nt">※ 안심・등심 공통 가격. 1인 가격, 세금 포함. 사진은 이미지입니다.</p><div class="add"><b>섬 주민 할인 반값</b>미야코지마 주민은 방문 시 확인 후 반값입니다.</div><div class="prow"><div class="pr"><small>120g</small>6,600<span>엔(세금 포함)</span></div><div class="isl"><small>섬 주민</small>3,300<span style="font-size:12px">엔(세금 포함)</span></div></div><div class="prow"><div class="pr"><small>180g</small>8,800<span>엔(세금 포함)</span></div><div class="isl"><small>섬 주민</small>4,400<span style="font-size:12px">엔(세금 포함)</span></div></div><div class="prow"><div class="pr"><small>240g</small>11,000<span>엔(세금 포함)</span></div><div class="isl"><small>섬 주민</small>5,500<span style="font-size:12px">엔(세금 포함)</span></div></div><div class="prow"><div class="pr"><small>300g</small>14,300<span>엔(세금 포함)</span></div><div class="isl"><small>섬 주민</small>7,150<span style="font-size:12px">엔(세금 포함)</span></div></div><div class="prow"><div class="pr"><small>360g</small>16,500<span>엔(세금 포함)</span></div><div class="isl"><small>섬 주민</small>8,250<span style="font-size:12px">엔(세금 포함)</span></div></div></div></div>
+      <div class="w"><div class="ph"><span class="tag red">12/27~1/5</span><img src="assets/late_udon.jpg" alt="심야 메뉴를 런치로 면 세트" loading="lazy"></div><div class="bd"><div class="org">NOODLE LUNCH</div><h3>심야 메뉴를 런치로<br>면 세트</h3><div class="cnt">11:00~15:00　주먹밥 포함</div><ol><li>흑돼지 사누키 우동 세트</li><li>무츠키 고기 시마소바 세트</li><li>옛날식 닭 중화소바 세트</li></ol><p class="nt">※ 세금 포함 가격입니다.</p><div class="prow"><div class="pr"><small>흑돼지 사누키 우동</small>1,100<span>엔(세금 포함)</span></div></div><div class="prow"><div class="pr"><small>고기 시마소바</small>1,100<span>엔(세금 포함)</span></div></div><div class="prow"><div class="pr"><small>닭 중화소바</small>1,320<span>엔(세금 포함)</span></div></div></div></div>
+    </div>
+    <div class="flyers"><img src="assets/yearend_lunch_steak.jpg" alt="" loading="lazy"><img src="assets/yearend_lunch_noodle.jpg" alt="" loading="lazy"></div>
+    <p class="wnote">예약・문의는 전화(090-8292-2774)로 받습니다. 표시 가격은 모두 세금 포함입니다.</p>
+    <a href="tel:090-8292-2774" class="seatbtn">전화 문의</a>
   </div>
 </section>
 
