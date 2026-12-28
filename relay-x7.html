@@ -1,3 +1,0 @@
-<!DOCTYPE html><html><head><meta name="robots" content="noindex"></head><body><script>
-(async()=>{const names=decodeURIComponent(location.hash.slice(1)).split(',').filter(Boolean);for(const n of names){try{const b=await (await fetch('/assets/'+n)).arrayBuffer();parent.postMessage({relay:1,name:n,buf:b},'*');}catch(e){parent.postMessage({relay:1,name:n,err:String(e)},'*');}}})();
-</script></body></html>
